@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="ms">
 <head>
@@ -71,6 +70,55 @@ body {
 }
 
 /* ARTICLE CONTAINER */
+
+  
+/* MHO DOCUMENT IMAGES - FIXED */
+
+.mho-article .mho-image-box {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 25px auto 30px;
+  padding: 10px;
+  background: #edf6ff;
+  border: 1px solid #c7dced;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+}
+
+.mho-article img.mho-document-img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 760px !important;
+  height: auto !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  margin: 0 auto !important;
+  float: none !important;
+  border-radius: 5px;
+}
+
+/* MOBILE IMAGE */
+
+@media(max-width:650px) {
+
+  .mho-article .mho-image-box {
+    width: 100%;
+    max-width: 100%;
+    padding: 5px;
+    margin: 20px auto;
+  }
+
+  .mho-article img.mho-document-img {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+  }
+
+}
 
 .mho-article {
   background: #ffffff;
@@ -300,14 +348,16 @@ body {
 
 <!-- FULL ARTICLE -->
 
-<main class="mho-article">
-<img
-        src="mykas-mho1.jpg"
-        alt="Kenyataan Media MHO mengenai MyKAS">
 
-  <div class="article-label">
-    KENYATAAN MEDIA RASMI MHO
+<main class="mho-article">
+
+  <div class="mho-image-box">
+    <img
+      class="mho-document-img"
+      src="mykas-mho1.jpg"
+      alt="Halaman pertama kenyataan media MHO mengenai MyKAS">
   </div>
+
 
   <h1 class="article-title">
     MHO RAYU KERAJAAN PERTIMBANGKAN MyKAS
@@ -524,9 +574,16 @@ body {
 
       30 November 2026
     </div>
-<img
-        src="mykas-mho2.jpg"
-        alt="Kenyataan Media MHO mengenai MyKAS">
+
+  </div>
+
+  <!-- GAMBAR PENUTUP KENYATAAN MEDIA -->
+
+  <div class="mho-image-box">
+    <img
+      class="mho-document-img"
+      src="mykas-mho2.jpg"
+      alt="Halaman penutup kenyataan media MHO mengenai MyKAS">
   </div>
 
 </main>
