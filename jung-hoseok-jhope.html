@@ -4,12 +4,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>J-HOPE | The Legend of Hope - NANIS.COM</title>
-
-<meta name="description" content="Discover the journey of BTS J-Hope: music, achievements, charity, viral moments, ARIRANG World Tour and memories with ARMY.">
+<title>J-HOPE | NANIS.COM — BTS THE LEGEND</title>
+<meta name="description" content="J-Hope of BTS: the dancer, rapper, artist and human hope. Discover his journey, solo music, ARIRANG World Tour, philanthropy and unforgettable moments.">
 
 <style>
+:root {
+  --red: #d40027;
+  --dark-red: #650014;
+  --black: #080808;
+  --white: #f7f4f2;
+  --grey: #b9b2b2;
+}
+
 * {
   box-sizing: border-box;
 }
@@ -17,215 +23,248 @@
 body {
   margin: 0;
   background: #080808;
-  color: #f4f4f4;
+  color: var(--white);
   font-family: Arial, Helvetica, sans-serif;
-  line-height: 1.8;
+  line-height: 1.75;
+}
+
+a {
+  color: #ff526d;
 }
 
 .jhope-page {
-  max-width: 1050px;
+  width: 100%;
+  max-width: 1100px;
   margin: auto;
   padding: 20px;
 }
 
-.jhope-header {
-  text-align: center;
-  padding: 45px 18px;
-  background: linear-gradient(145deg, #31000a, #080808 75%);
-  border-bottom: 3px solid #c90024;
-}
-
-.jhope-header .series {
-  color: #ff536b;
+.jhope-topline {
+  color: #ff3659;
   letter-spacing: 4px;
   font-size: 12px;
-}
-
-.jhope-header h1 {
-  color: #fff;
-  font-size: clamp(42px, 8vw, 76px);
-  letter-spacing: 6px;
+  text-transform: uppercase;
+  text-align: center;
   margin: 12px 0;
 }
 
-.jhope-header h2 {
-  color: #ff304b;
-  font-size: 16px;
-  letter-spacing: 3px;
+.jhope-hero {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #7e001c;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #26000b, #080808 65%, #470014);
+}
+
+.jhope-hero img {
+  display: block;
+  width: 100%;
+  max-height: 620px;
+  object-fit: cover;
+  object-position: center 25%;
+  opacity: .83;
+}
+
+.jhope-hero-content {
+  padding: 25px;
+  text-align: center;
+  background: linear-gradient(180deg, #170007, #080808);
+}
+
+.jhope-hero h1 {
+  margin: 0;
+  color: #fff;
+  font-family: Georgia, serif;
+  font-size: clamp(42px, 8vw, 76px);
+  letter-spacing: 8px;
+  line-height: 1.2;
+  text-shadow: 0 0 20px #a90027;
+}
+
+.jhope-hero h2 {
+  color: #ff3659;
+  font-size: 14px;
+  letter-spacing: 4px;
   font-weight: normal;
 }
 
-.jhope-header p {
-  color: #ccc;
-  font-size: 13px;
-}
-
-.jhope-cover {
-  margin: 25px 0;
-}
-
-.jhope-cover img,
-.jhope-photo img {
-  width: 100%;
-  height: auto;
-  display: block;
-  border-radius: 12px;
-  border: 1px solid #65101f;
-}
-
-.jhope-photo {
-  margin: 28px 0;
-}
-
-.jhope-photo figcaption {
+.jhope-intro {
   text-align: center;
-  color: #aaa;
-  font-size: 12px;
-  padding: 9px;
+  max-width: 850px;
+  margin: 35px auto;
+  color: #ded7d7;
+  font-size: 17px;
 }
 
 .jhope-section {
-  margin: 45px 0;
+  margin: 48px 0;
 }
 
 .jhope-section h2 {
-  color: #ff304b;
-  border-left: 5px solid #c90024;
-  padding-left: 14px;
-  font-size: 24px;
-  line-height: 1.4;
+  color: #ff3659;
+  font-family: Georgia, serif;
+  font-size: 29px;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #71001a;
+  padding-bottom: 12px;
 }
 
 .jhope-section h3 {
   color: #fff;
-  margin-top: 28px;
   font-size: 19px;
 }
 
 .jhope-section p {
-  color: #dedede;
-  text-align: justify;
-  font-size: 16px;
+  color: #d5cece;
 }
 
-.jhope-highlight {
-  background: #19070b;
-  border-left: 4px solid #e00032;
-  border-top: 1px solid #65101f;
-  border-bottom: 1px solid #65101f;
-  padding: 20px;
+.jhope-photo {
   margin: 25px 0;
-  border-radius: 7px;
-  color: #eee;
+  background: #13070a;
+  border: 1px solid #4c101c;
+  border-radius: 14px;
+  overflow: hidden;
 }
 
-.jhope-quote {
+.jhope-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 650px;
+  object-fit: cover;
+}
+
+.jhope-photo figcaption {
+  padding: 11px 14px;
+  color: #c5baba;
+  font-size: 12px;
   text-align: center;
-  padding: 28px 20px;
-  margin: 35px 0;
-  background: linear-gradient(135deg, #39000d, #100707);
-  border-top: 1px solid #e00032;
-  border-bottom: 1px solid #e00032;
-  color: white;
-  font-size: 20px;
-  font-style: italic;
-}
-
-.jhope-list {
-  padding-left: 22px;
-  color: #ddd;
-}
-
-.jhope-list li {
-  margin-bottom: 12px;
 }
 
 .jhope-gallery {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 12px;
-  margin: 25px 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
 }
 
 .jhope-gallery figure {
   margin: 0;
-  background: #120609;
-  border: 1px solid #58101e;
-  border-radius: 10px;
   overflow: hidden;
+  border: 1px solid #571020;
+  border-radius: 12px;
+  background: #16080b;
 }
 
 .jhope-gallery img {
-  width: 100%;
   display: block;
-  aspect-ratio: 4 / 5;
+  width: 100%;
+  height: 270px;
   object-fit: cover;
 }
 
 .jhope-gallery figcaption {
-  color: #ccc;
+  padding: 10px;
+  color: #c9bfc1;
   font-size: 12px;
-  text-align: center;
-  padding: 9px;
 }
 
-.jhope-source {
+.jhope-highlight {
+  border-left: 4px solid #e00030;
+  background: linear-gradient(90deg, #26000b, #100609);
   padding: 20px;
-  background: #111;
-  border: 1px solid #50101c;
-  border-radius: 10px;
   margin: 25px 0;
+  color: #f4e9eb;
 }
 
-.jhope-source a {
-  color: #ff687c;
+.jhope-album {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.jhope-album div {
+  border: 1px solid #50101e;
+  border-radius: 12px;
+  background: #14090c;
+  padding: 18px;
+}
+
+.jhope-album strong {
+  color: #ff526d;
+  display: block;
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.jhope-quote {
+  text-align: center;
+  padding: 35px 20px;
+  margin: 40px 0;
+  background: linear-gradient(135deg, #3a0010, #100609);
+  border-top: 1px solid #c9002b;
+  border-bottom: 1px solid #c9002b;
+  font-family: Georgia, serif;
+  font-size: 23px;
+  font-style: italic;
+  color: #fff;
+}
+
+.jhope-sources {
+  font-size: 13px;
+  color: #aaa;
+  border-top: 1px solid #4b1722;
+  padding-top: 20px;
+}
+
+.jhope-back {
+  display: block;
+  text-align: center;
+  margin: 35px auto;
+  padding: 14px 22px;
+  max-width: 300px;
+  border: 1px solid #d40027;
+  border-radius: 30px;
+  background: #26000b;
+  color: white;
   text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 2px;
 }
 
-.jhope-source li {
-  margin-bottom: 10px;
-  color: #ddd;
+.jhope-back:hover {
+  background: #b00025;
 }
 
 .jhope-footer {
-  margin-top: 55px;
-  padding: 30px 15px;
   text-align: center;
-  background: #180509;
-  border-top: 3px solid #c90024;
-}
-
-.jhope-footer h2 {
-  color: #ff304b;
-  letter-spacing: 4px;
-}
-
-.jhope-footer p {
-  color: #aaa;
+  color: #8e8587;
+  border-top: 1px solid #42101b;
+  padding: 25px 10px;
   font-size: 12px;
+  letter-spacing: 2px;
 }
 
-.jhope-tags span {
-  display: inline-block;
-  border: 1px solid #8b1b30;
-  color: #ffb6c1;
-  border-radius: 20px;
-  padding: 5px 12px;
-  margin: 4px;
-  font-size: 11px;
-}
-
-@media(max-width:600px) {
+@media(max-width:650px) {
   .jhope-page {
-    padding: 13px;
+    padding: 12px;
   }
 
-  .jhope-section p {
+  .jhope-gallery,
+  .jhope-album {
+    grid-template-columns: 1fr;
+  }
+
+  .jhope-gallery img {
+    height: auto;
+    max-height: 450px;
+  }
+
+  .jhope-section h2 {
+    font-size: 24px;
+  }
+
+  .jhope-intro {
     font-size: 15px;
-  }
-
-  .jhope-gallery {
-    gap: 8px;
   }
 }
 </style>
@@ -235,660 +274,484 @@ body {
 
 <main class="jhope-page">
 
-<header class="jhope-header">
-  <div class="series">BTS THE LEGEND · MEET THE SEVEN</div>
-  <h1>J-HOPE</h1>
-  <h2>THE LEGEND OF HOPE</h2>
-  <p>JUNG HOSEOK · RAPPER · DANCER · PERFORMER · ARTIST</p>
+<div class="jhope-topline">NANIS.COM PRESENTS · BTS THE LEGEND</div>
+
+<header class="jhope-hero">
+  <img
+    src="https://wimg.sedaily.com/news/cms/2026/07/09/news-p.v1.20260709.7c298a640c1c4e44ac7ee443c231cdcc_P1.jpg"
+    alt="J-Hope performing during BTS ARIRANG World Tour"
+    referrerpolicy="no-referrer">
+
+  <div class="jhope-hero-content">
+    <h1>J-HOPE</h1>
+    <h2>JUNG HOSEOK · THE HUMAN HOPE</h2>
+    <p>THE DANCER · THE RAPPER · THE ARTIST · THE LIGHT</p>
+  </div>
 </header>
 
-<!-- MAIN FEATURE PHOTO -->
-<figure class="jhope-cover">
-  <img src="J-Hope.jpg"
-       alt="J-Hope performing during the BTS ARIRANG World Tour">
-</figure>
+<div class="jhope-intro">
+  <p>
+    There are artists who perform, artists who inspire, and artists
+    who leave a lasting impression through the energy they bring
+    into every moment. Jung Hoseok, globally known as J-Hope,
+    represents all three.
+  </p>
+  <p>
+    As a member of BTS, a solo performer, songwriter, producer
+    and dancer, J-Hope has built an identity that reaches far
+    beyond the stage. His story is one of discipline, creativity,
+    confidence, gratitude and an enduring connection with ARMY.
+  </p>
+</div>
 
 <section class="jhope-section">
-<h2>01. THE STORY BEHIND J-HOPE</h2>
+<h2>01 · THE JOURNEY OF JUNG HOSEOK</h2>
 
 <p>
-Born Jung Hoseok on February 18, 1994, in Gwangju,
-South Korea, J-Hope is one of the seven members of BTS.
-He is recognised for his powerful dancing, distinctive
-rap style, expressive performances and positive energy.
+Born on February 18, 1994, in Gwangju, South Korea, Jung Hoseok
+developed an early passion for dance. Before becoming an
+internationally recognised performer, he was already known
+for his commitment to movement, rhythm and performance.
 </p>
 
 <p>
-Before becoming an international star, Hoseok developed
-his skills through street dance. His early experience
-helped shape the performer audiences recognise today:
-a dancer with precision, musical awareness and a strong
-understanding of the stage.
+His years of dance training helped shape the performer audiences
+know today. His style combines precision, musicality, expression
+and an ability to make choreography feel alive.
 </p>
 
 <p>
-His name, J-Hope, represents more than a stage identity.
-It reflects the positive message he has shared with
-fans throughout his career. His familiar introduction,
-"I'm your hope, you're my hope, I'm J-Hope," became
-one of the most recognisable greetings in BTS culture.
+When BTS debuted in 2013, J-Hope became one of the group's
+key performers, contributing as a rapper, dancer and creative
+force. His stage presence became an essential part of the
+group's identity.
 </p>
 
 <figure class="jhope-photo">
-  <img src="J-Hope-early-years.jpg"
-       alt="J-Hope during his early BTS years">
-  <figcaption>From Gwangju to the global stage</figcaption>
+  <img
+    src="https://image.xportsnews.com/contents/images/upload/article/2026/0323/1774193833319055.jpg"
+    alt="J-Hope during BTS ARIRANG comeback performance"
+    loading="lazy"
+    referrerpolicy="no-referrer">
+  <figcaption>
+    J-Hope at BTS Comeback Live: ARIRANG, Seoul, March 2026.
+    Photo source: Xportsnews.
+  </figcaption>
 </figure>
 </section>
 
 <section class="jhope-section">
-<h2>02. THE DANCER WHO BECAME A GLOBAL PERFORMER</h2>
+<h2>02 · THE ART OF PERFORMANCE</h2>
 
 <p>
-J-Hope's dance ability is one of the defining elements
-of BTS performances. His movement combines rhythm,
-control, speed and expression, allowing him to bring
-a distinctive character to the group's choreography.
+J-Hope is widely recognised for his dance ability and his
+understanding of stage performance. His movements are sharp
+yet expressive, powerful yet controlled. He does not simply
+follow the rhythm; he interprets it.
 </p>
 
 <p>
-His background in street dance gave him a foundation
-that continues to influence his artistic identity.
-He is not simply following choreography; he brings
-his own interpretation and personality into every
-performance.
+Within BTS, he has played an important role in dance practice,
+performance preparation and the group's overall stage energy.
+His ability to move between intense choreography and relaxed
+audience interaction has made him one of the group's most
+distinctive performers.
 </p>
 
 <p>
-Over the years, audiences have seen different sides
-of his stage presence, from energetic group performances
-to more personal solo stages.
+For many fans, his greatest strength is the way he transforms
+a performance into an experience. A change in expression,
+a small gesture or a moment of interaction with the crowd
+can become a memorable part of a concert.
 </p>
 
 <figure class="jhope-photo">
-  <img src="J-Hope-dance.jpg"
-       alt="J-Hope showcasing his dance skills on stage">
-  <figcaption>Movement, rhythm and the unmistakable J-Hope energy</figcaption>
+  <img
+    src="https://pbs.twimg.com/media/HFnoSl5XYAAItTz.jpg"
+    alt="J-Hope performing in black during ARIRANG tour"
+    loading="lazy"
+    referrerpolicy="no-referrer">
+  <figcaption>
+    J-Hope in a powerful stage moment during the ARIRANG tour.
+    Fan photography: Adonis.
+  </figcaption>
 </figure>
 </section>
 
 <section class="jhope-section">
-<h2>03. BTS — SEVEN MEMBERS, ONE HISTORY</h2>
+<h2>03 · THE SOLO ARTIST: A WORLD OF HIS OWN</h2>
 
 <p>
-J-Hope debuted with BTS in June 2013 alongside RM,
-Jin, SUGA, Jimin, V and Jung Kook. Together, the
-seven members developed a musical identity that
-reached audiences across languages and cultures.
+J-Hope's solo career reveals another side of his creativity.
+While BTS provides a collective musical identity, his individual
+work allows him to explore personal ideas, sounds, visual concepts
+and artistic directions.
 </p>
+
+<div class="jhope-album">
+  <div>
+    <strong>HOPE WORLD · 2018</strong>
+    His first solo mixtape introduced listeners to a colourful
+    and imaginative musical world, reflecting his personality
+    and creative confidence.
+  </div>
+
+  <div>
+    <strong>JACK IN THE BOX · 2022</strong>
+    A more introspective and experimental project that explored
+    a darker, more complex artistic identity.
+  </div>
+
+  <div>
+    <strong>HOPE ON THE STREET VOL.1 · 2024</strong>
+    A project connected to his lifelong passion for street dance,
+    bringing music and movement together.
+  </div>
+
+  <div>
+    <strong>SOLO ARTISTRY</strong>
+    Through collaborations, performances and individual releases,
+    J-Hope continues to develop a sound and identity that are
+    recognisably his own.
+  </div>
+</div>
 
 <p>
-Within the group, J-Hope is known as a rapper and
-the main dancer. His contribution to BTS performances
-is especially visible in choreography, stage formation
-and the energy of live shows.
+His solo work demonstrates that the name J-Hope is not simply
+an extension of BTS. It is also an independent artistic identity
+with its own direction, ambition and audience.
 </p>
-
-<p>
-BTS's journey has included international chart success,
-major awards, stadium tours and a global fan community.
-J-Hope's story is inseparable from that shared history.
-</p>
-
-<figure class="jhope-photo">
-  <img src="J-Hope-BTS.jpg"
-       alt="J-Hope with BTS members">
-  <figcaption>Seven members. One shared journey.</figcaption>
-</figure>
 </section>
 
 <section class="jhope-section">
-<h2>04. THE SOLO ARTIST — HOPE WORLD TO JACK IN THE BOX</h2>
-
-<h3>HOPE WORLD — 2018</h3>
+<h2>04 · LOLLAPALOOZA AND GLOBAL RECOGNITION</h2>
 
 <p>
-J-Hope introduced his individual musical identity
-through Hope World, a mixtape released in 2018.
-The project explored his personality through colourful
-visuals, hip-hop influences and playful musical ideas.
+One of the defining milestones in J-Hope's solo journey came
+when he headlined Lollapalooza in Chicago in 2022. The performance
+marked an important moment in his development as a solo artist
+and brought his music to a major international festival audience.
 </p>
 
 <p>
-Hope World entered the Billboard 200, giving his
-solo career an important international milestone.
-It also offered listeners a closer look at the
-creativity behind the performer.
-</p>
-
-<figure class="jhope-photo">
-  <img src="J-Hope-Hope-World.jpg"
-       alt="J-Hope Hope World era">
-  <figcaption>HOPE WORLD — a colourful introduction to his solo identity</figcaption>
-</figure>
-
-<h3>JACK IN THE BOX — 2022</h3>
-
-<p>
-In July 2022, J-Hope released Jack In The Box,
-his first official solo studio album. The project
-revealed a darker and more experimental side of
-his artistry.
+The appearance represented more than a concert. It showed
+his confidence in carrying an entire stage independently,
+connecting with an international crowd and presenting his
+artistic identity beyond the group format.
 </p>
 
 <p>
-Songs such as MORE and Arson explored ambition,
-personal identity and the pressure of creative
-expectations. The album showed that his musical
-personality could extend beyond the bright image
-often associated with his stage name.
+His journey continued through solo releases, international
+appearances, collaborations and a growing global fan community.
 </p>
-
-<p>
-The album reached No. 17 on the Billboard 200
-and topped iTunes album charts in 49 countries
-following its release.
-</p>
-
-<figure class="jhope-photo">
-  <img src="J-Hope-Jack-in-the-Box.jpg"
-       alt="J-Hope Jack in the Box album era">
-  <figcaption>JACK IN THE BOX — a bold artistic transformation</figcaption>
-</figure>
-
-<h3>HOPE ON THE STREET VOL.1 — 2024</h3>
-
-<p>
-Released in March 2024, Hope on the Street Vol.1
-returned to the foundation of his artistic journey:
-street dance.
-</p>
-
-<p>
-The project was accompanied by a documentary series
-that explored dance culture, artistic influences
-and the people who helped shape his development.
-It connected his global success with the passion
-that existed long before his debut.
-</p>
-
-<p>
-The album reached No. 5 on the Billboard 200,
-marking another important achievement in his solo career.
-</p>
-
-<figure class="jhope-photo">
-  <img src="J-Hope-Hope-on-the-Street.jpg"
-       alt="J-Hope Hope on the Street project">
-  <figcaption>HOPE ON THE STREET — celebrating the roots of movement</figcaption>
-</figure>
 </section>
 
 <section class="jhope-section">
-<h2>05. SOLO MUSIC, COLLABORATIONS AND CREATIVE GROWTH</h2>
+<h2>05 · BTS WORLD TOUR 'ARIRANG' 2026</h2>
 
 <p>
-J-Hope has continued to explore different sounds
-and collaborations throughout his career. His
-music reflects an artist who is willing to experiment
-rather than remain within a single genre.
+2026 marked another major chapter for BTS and its members.
+The BTS WORLD TOUR 'ARIRANG' brought the group back to stadium
+stages across multiple countries, giving fans the opportunity
+to experience the seven members performing together again.
 </p>
 
-<ul class="jhope-list">
-<li><strong>Chicken Noodle Soup</strong> featuring Becky G — 2019.</li>
-<li><strong>MORE</strong> — a powerful solo release from Jack In The Box.</li>
-<li><strong>Arson</strong> — an intense exploration of ambition and identity.</li>
-<li><strong>on the street</strong> featuring J. Cole — 2023.</li>
-<li><strong>HOPE ON THE STREET VOL.1</strong> — 2024.</li>
-<li><strong>Sweet Dreams</strong> featuring Miguel — 2025.</li>
-<li><strong>MONA LISA</strong> — 2025.</li>
-<li><strong>Killin' It Girl</strong> featuring GloRilla — 2025.</li>
-</ul>
-
 <p>
-These projects demonstrate the range of his artistic
-interests, from hip-hop and pop to dance-oriented
-music and international collaborations.
+For J-Hope, the tour became another platform to demonstrate
+his performance ability, stage confidence and connection
+with audiences around the world.
 </p>
 
 <figure class="jhope-photo">
-  <img src="J-Hope-solo-era.jpg"
-       alt="J-Hope solo music career">
-  <figcaption>A creative journey beyond one musical style</figcaption>
+  <img
+    src="https://news.nateimg.co.kr/orgImg/xs/2026/04/20/1776671618397379.jpg"
+    alt="J-Hope raising his arms during an ARIRANG tour performance"
+    loading="lazy"
+    referrerpolicy="no-referrer">
+  <figcaption>
+    J-Hope sharing an emotional and energetic moment on stage.
+    Photo source: News Nate.
+  </figcaption>
 </figure>
-</section>
-
-<section class="jhope-section">
-<h2>06. LOLLAPALOOZA — MAKING HISTORY</h2>
 
 <p>
-One of the most significant moments in J-Hope's
-solo career came in July 2022, when he headlined
-the main stage at Lollapalooza in Chicago.
+The tour's schedule included performances in Asia, North America,
+Europe and South America. The official tour calendar also listed
+Bangkok in December 2026, followed by Kuala Lumpur on December
+12 and 13.
 </p>
 
 <p>
-He became the first South Korean artist to headline
-the main stage of a major United States music festival.
-The performance was an important milestone for
-his solo career and for Korean artists on the
-international festival circuit.
-</p>
-
-<p>
-The show demonstrated that J-Hope could command
-a major festival stage independently, bringing
-together his musical identity, dance skills and
-performance experience.
-</p>
-
-<figure class="jhope-photo">
-  <img src="J-Hope-Lollapalooza.jpg"
-       alt="J-Hope performing at Lollapalooza 2022">
-  <figcaption>A landmark performance in his solo journey</figcaption>
-</figure>
-</section>
-
-<section class="jhope-section">
-<h2>07. A HEART THAT GIVES — CHARITY AND HUMANITY</h2>
-
-<p>
-Beyond music, J-Hope has consistently used his
-success to support people and communities in need.
-His charitable contributions have included
-children's healthcare, education and animal welfare.
-</p>
-
-<h3>350 MILLION WON IN BIRTHDAY DONATIONS — 2026</h3>
-
-<p>
-In February 2026, J-Hope marked his birthday
-by donating a total of 350 million Korean won
-to several charitable causes.
-</p>
-
-<ul class="jhope-list">
-<li>200 million won to Asan Medical Center Children's Hospital.</li>
-<li>100 million won through ChildFund Korea for student scholarships.</li>
-<li>50 million won to animal protection organisations.</li>
-</ul>
-
-<p>
-The hospital donation supports improvements to
-medical facilities and treatment environments
-for children and young patients. The scholarship
-contribution supports students pursuing their
-education, while the animal welfare donation
-supports organisations protecting animals in need.
-</p>
-
-<h3>CONTINUED SUPPORT FOR CHILDREN</h3>
-
-<p>
-J-Hope's contributions to Asan Medical Center
-have continued over several years. The hospital
-reported that his cumulative donations to the
-institution reached 500 million won by February 2026.
-</p>
-
-<p>
-His work with ChildFund Korea has also been
-recognised through the Green Noble Trinity Club,
-which recognises donors whose cumulative
-contributions reach one billion won.
-</p>
-
-<h3>CARE FOR ABANDONED ANIMALS</h3>
-
-<p>
-In November 2026, reports revealed that J-Hope
-had quietly supported an abandoned dog shelter
-in Busan for several years. His assistance reportedly
-included pet food and support for improving
-shelter facilities and kennels.
-</p>
-
-<p>
-The story also inspired fans to contribute to
-animal welfare, showing how a public figure's
-kindness can encourage others to take action.
+For Malaysian ARMY, the Kuala Lumpur concerts are especially
+meaningful: a chance to welcome BTS and witness J-Hope's
+performance on home ground.
 </p>
 
 <div class="jhope-highlight">
-<strong>More than a public image:</strong>
-His charitable work shows how success can be
-used to support children, students and animals
-that need care and protection.
+  <strong>ARIRANG 2026 · A GLOBAL JOURNEY</strong>
+  <p>
+    From Seoul to international stadiums, the tour celebrates
+    the return of BTS as a group and the bond that continues
+    to connect the members with ARMY.
+  </p>
+  <a href="https://bighitsmusic.com/bts/tour/" target="_blank" rel="noopener">
+    View the official BTS tour schedule ↗
+  </a>
+</div>
+</section>
+
+<section class="jhope-section">
+<h2>06 · HUMAN HOPE: GIVING BACK</h2>
+
+<p>
+Beyond music and performance, J-Hope has also drawn attention
+for his charitable contributions. His birthday has become
+an occasion for meaningful giving, reflecting his desire
+to support people and causes in need.
+</p>
+
+<p>
+In February 2026, reports stated that J-Hope made charitable
+contributions totalling 350 million Korean won. The donations
+supported children's medical care, educational scholarships
+and animal welfare organisations.
+</p>
+
+<p>
+A reported 200 million won was directed to the children's
+hospital at Asan Medical Center. Another 100 million won
+supported children's education through ChildFund Korea.
+A further 50 million won was raised through a charity event
+and directed to animal welfare causes.
+</p>
+
+<p>
+These contributions reflect a side of J-Hope that fans often
+associate with his public image: gratitude, compassion and
+a wish to turn personal success into something meaningful
+for others.
+</p>
+
+<div class="jhope-highlight">
+  <strong>HUMAN HOPE · MORE THAN A NAME</strong>
+  <p>
+    His charitable work reminds fans that influence can be
+    used not only to entertain, but also to support communities,
+    children and animals in need.
+  </p>
 </div>
 
+<p>
+Read the report:
+  <a href="https://www.malaymail.com/amp/news/showbiz/2026/02/19/birthday-boy-j-hope-gives-back-big-donating-rm944000-to-children-students-and-animals-in-need/209637"
+     target="_blank" rel="noopener">
+     Malay Mail — J-Hope's 2026 birthday donations ↗
+  </a>
+</p>
+</section>
+
+<section class="jhope-section">
+<h2>07 · J-HOPE AND THE ARMY CONNECTION</h2>
+
+<p>
+The relationship between J-Hope and ARMY is built through
+years of shared experiences. Concerts, live broadcasts,
+social media updates, behind-the-scenes moments and fan
+projects have helped create a connection that reaches
+across borders.
+</p>
+
+<p>
+His warm expressions, playful interactions and familiar
+stage gestures often become popular subjects among fans.
+A short video, a photograph or a spontaneous moment can
+quickly travel across fan communities around the world.
+</p>
+
+<p>
+Fan photographers and dedicated fanbases also play a role
+in documenting his journey. Their concert photographs,
+event updates and creative projects preserve moments
+that fans may otherwise never see.
+</p>
+
 <figure class="jhope-photo">
-  <img src="J-Hope-charity.jpg"
-       alt="J-Hope charity and humanitarian work">
-  <figcaption>Sharing hope beyond the stage</figcaption>
+  <img
+    src="https://pbs.twimg.com/media/HHCxXCLWEAAtnpu.jpg"
+    alt="J-Hope making a heart gesture for fans"
+    loading="lazy"
+    referrerpolicy="no-referrer">
+  <figcaption>
+    A heart gesture shared with fans during the ARIRANG tour.
+    Fan photography: Adonis.
+  </figcaption>
 </figure>
 </section>
 
 <section class="jhope-section">
-<h2>08. THE ARIRANG WORLD TOUR — A NEW CHAPTER WITH BTS</h2>
+<h2>08 · MOMENTS WITH BTS MEMBERS</h2>
 
 <p>
-The 2026 BTS ARIRANG era brought the seven members
-together for a new chapter in their group journey.
-The world tour has taken BTS to major venues
-and reunited the group with fans across different
-regions.
+J-Hope's story cannot be separated from the other six members
+of BTS. Their friendship, teamwork and shared experiences
+have become an important part of the group's identity.
 </p>
 
 <p>
-For J-Hope, the tour is another opportunity to
-showcase his performance experience and reconnect
-with ARMY through live music.
+His playful interactions with Jimin are especially familiar
+to fans, who often celebrate their friendship through the
+nickname "HobiMin". Their shared dance background, humour
+and comfortable chemistry have produced many memorable
+moments on stage and behind the scenes.
 </p>
 
 <p>
-The North American leg concluded in September 2026.
-According to Yonhap News Agency, the 31 shows
-across 12 cities attracted approximately 1.92 million
-fans during the tour's North American run.
+His interactions with RM, Jin, SUGA, V and Jungkook also
+show the different personalities that make BTS work as
+a team. Each member contributes something different,
+and J-Hope's energy often brings a bright and lively
+balance to the group.
 </p>
 
 <p>
-The Asian leg continued in late 2026, including
-the Bangkok concerts in December. The tour has
-also generated a large collection of photographs,
-fan projects and shared memories across the
-international ARMY community.
+These relationships are not just entertainment moments.
+They are part of a long journey built through years of
+training, performances, challenges and achievements together.
 </p>
-
-<figure class="jhope-photo">
-  <img src="J-Hope-ARIRANG.jpg"
-       alt="J-Hope performing during BTS ARIRANG World Tour">
-  <figcaption>J-Hope on stage during the ARIRANG era</figcaption>
-</figure>
 </section>
 
 <section class="jhope-section">
-<h2>09. AWARDS AND GLOBAL RECOGNITION — 2026</h2>
+<h2>09 · THE J-HOPE PHOTO COLLECTION</h2>
 
 <p>
-J-Hope's influence continues to extend beyond
-his work with BTS. His solo releases and
-collaborations have kept his name visible
-across international music communities.
+A visual collection celebrating J-Hope's stage presence,
+fashion, fan interactions and ARIRANG tour journey.
 </p>
-
-<p>
-In 2026, his collaboration with LE SSERAFIM
-on SPAGHETTI received recognition at the
-MAMA Awards, including Best Collaboration
-and Best Song Top 10 according to fan-community
-award updates.
-</p>
-
-<p>
-His ongoing work with BTS, his solo music
-and his international appearances continue
-to contribute to his reputation as a versatile
-performer and artist.
-</p>
-
-<figure class="jhope-photo">
-  <img src="J-Hope-awards-2026.jpg"
-       alt="J-Hope award and music recognition moments">
-  <figcaption>Celebrating music, collaboration and artistic growth</figcaption>
-</figure>
-</section>
-
-<section class="jhope-section">
-<h2>10. VIRAL MOMENTS — THE WORLD WATCHES J-HOPE</h2>
-
-<p>
-J-Hope's public appearances frequently become
-popular topics among fans. His stage outfits,
-dance moments, airport appearances and interactions
-with other BTS members are widely shared across
-social media.
-</p>
-
-<p>
-During the 2026 ARIRANG tour, fan communities
-shared concert photographs, fancams and behind-the-scenes
-moments from different cities.
-</p>
-
-<p>
-One example was the multi-angle fan camera project
-shared by the J-Hope fansite Adonis during the
-Goyang concerts in April 2026. The project attracted
-attention for combining footage from multiple
-viewing angles to capture his stage performance.
-</p>
-
-<h3>THE FASHION AND STYLE MOMENTS</h3>
-
-<p>
-J-Hope's fashion identity has also become an
-important part of his public image. From streetwear
-inspired looks to luxury fashion appearances,
-he continues to explore a style that reflects
-his personality and artistic confidence.
-</p>
-
-<figure class="jhope-photo">
-  <img src="J-Hope-viral-moments.jpg"
-       alt="J-Hope viral concert and social media moments">
-  <figcaption>Moments that ARMY continue to share around the world</figcaption>
-</figure>
-</section>
-
-<section class="jhope-section">
-<h2>11. HOBIMIN, BTS FRIENDSHIP AND THE ARMY CONNECTION</h2>
-
-<p>
-The relationship between J-Hope and the other
-BTS members is another part of the story that
-fans love to celebrate.
-</p>
-
-<p>
-His moments with Jimin, often affectionately
-shared by fans under the name HobiMin, have
-become popular among ARMY. Their playful
-interactions and friendship are frequently
-captured in concert photographs and behind-the-scenes
-content.
-</p>
-
-<p>
-Beyond individual friendships, J-Hope's connection
-with all seven members reflects the years of
-shared work, performances and experiences
-that have shaped BTS.
-</p>
-
-<p>
-The relationship between J-Hope and ARMY is
-also visible through fan projects, birthday
-celebrations, concert banners, letters and
-support initiatives organised in different
-countries.
-</p>
-
-<figure class="jhope-photo">
-  <img src="J-Hope-HobiMin.jpg"
-       alt="J-Hope and Jimin together">
-  <figcaption>HobiMin — friendship and memories loved by ARMY</figcaption>
-</figure>
-
-<figure class="jhope-photo">
-  <img src="J-Hope-ARMY.jpg"
-       alt="J-Hope connecting with ARMY">
-  <figcaption>A special connection between J-Hope and ARMY</figcaption>
-</figure>
-</section>
-
-<section class="jhope-section">
-<h2>12. THE LEGACY OF HOPE — THE STORY CONTINUES</h2>
-
-<p>
-J-Hope's journey is a story of discipline,
-creativity and continuous growth. From his
-early dance years to the global stages of BTS,
-he has built an identity that combines music,
-movement and personal expression.
-</p>
-
-<p>
-His solo projects have shown different sides
-of his artistry. His charitable contributions
-have demonstrated a commitment to helping
-others. His performances continue to bring
-energy to audiences around the world.
-</p>
-
-<p>
-For ARMY, every era has its own memories:
-the early BTS performances, Hope World,
-Jack In The Box, Hope on the Street and the
-new experiences of the ARIRANG era.
-</p>
-
-<p>
-The story of J-Hope is still being written.
-His journey reminds fans that hope is not
-only a feeling, but something that can be
-shared through creativity, kindness and
-the courage to keep moving forward.
-</p>
-
-<div class="jhope-quote">
-"Keep moving forward. Keep creating.
-Keep sharing hope."
-</div>
-
-<h3>J-HOPE PHOTO COLLECTION — ARMY MEMORIES</h3>
 
 <div class="jhope-gallery">
 
-<figure>
-<img src="J-Hope-gallery-01.jpg" alt="J-Hope concert photo 1" loading="lazy">
-<figcaption>On stage with ARMY</figcaption>
-</figure>
+  <figure>
+    <img
+      src="https://wimg.sedaily.com/news/cms/2026/07/09/news-p.v1.20260709.7c298a640c1c4e44ac7ee443c231cdcc_P1.jpg"
+      alt="J-Hope performing under purple stage lighting"
+      loading="lazy"
+      referrerpolicy="no-referrer">
+    <figcaption>ARIRANG World Tour · London stage moment. Photo: Seoul Economic Daily.</figcaption>
+  </figure>
 
-<figure>
-<img src="J-Hope-gallery-02.jpg" alt="J-Hope concert photo 2" loading="lazy">
-<figcaption>The performer</figcaption>
-</figure>
+  <figure>
+    <img
+      src="https://pbs.twimg.com/media/HIB0E14WMAAtOKq.jpg"
+      alt="J-Hope performing in a cowboy hat"
+      loading="lazy"
+      referrerpolicy="no-referrer">
+    <figcaption>J-Hope's memorable cowboy hat look. Fan photography: Adonis.</figcaption>
+  </figure>
 
-<figure>
-<img src="J-Hope-gallery-03.jpg" alt="J-Hope concert photo 3" loading="lazy">
-<figcaption>ARIRANG era</figcaption>
-</figure>
+  <figure>
+    <img
+      src="https://pbs.twimg.com/media/HIfWhA5agAAuPMN.jpg"
+      alt="J-Hope performing in black leather stage outfit"
+      loading="lazy"
+      referrerpolicy="no-referrer">
+    <figcaption>J-Hope in a striking black stage outfit. Fan photography: Adonis.</figcaption>
+  </figure>
 
-<figure>
-<img src="J-Hope-gallery-04.jpg" alt="J-Hope close-up photo" loading="lazy">
-<figcaption>Hobi's smile</figcaption>
-</figure>
+  <figure>
+    <img
+      src="https://image.xportsnews.com/contents/images/upload/article/2026/0323/1774193833319055.jpg"
+      alt="J-Hope performing at BTS ARIRANG comeback live"
+      loading="lazy"
+      referrerpolicy="no-referrer">
+    <figcaption>ARIRANG comeback live in Seoul. Photo: Xportsnews.</figcaption>
+  </figure>
 
-<figure>
-<img src="J-Hope-gallery-05.jpg" alt="J-Hope dancing" loading="lazy">
-<figcaption>Dance and energy</figcaption>
-</figure>
+  <figure>
+    <img
+      src="https://news.nateimg.co.kr/orgImg/xs/2026/04/20/1776671618397379.jpg"
+      alt="J-Hope celebrating with the audience"
+      loading="lazy"
+      referrerpolicy="no-referrer">
+    <figcaption>A joyful moment with the audience. Photo: News Nate.</figcaption>
+  </figure>
 
-<figure>
-<img src="J-Hope-gallery-06.jpg" alt="J-Hope with BTS" loading="lazy">
-<figcaption>Seven together</figcaption>
-</figure>
-
-<figure>
-<img src="J-Hope-gallery-07.jpg" alt="J-Hope solo stage" loading="lazy">
-<figcaption>Solo artist</figcaption>
-</figure>
-
-<figure>
-<img src="J-Hope-gallery-08.jpg" alt="J-Hope with fans" loading="lazy">
-<figcaption>Forever with ARMY</figcaption>
-</figure>
-
-<figure>
-<img src="J-Hope-gallery-09.jpg" alt="J-Hope fan photography" loading="lazy">
-<figcaption>Captured by ARMY</figcaption>
-</figure>
-
-<figure>
-<img src="J-Hope-gallery-10.jpg" alt="J-Hope stage portrait" loading="lazy">
-<figcaption>A memorable moment</figcaption>
-</figure>
-
-<figure>
-<img src="J-Hope-gallery-11.jpg" alt="J-Hope backstage" loading="lazy">
-<figcaption>Behind the scenes</figcaption>
-</figure>
-
-<figure>
-<img src="J-Hope-gallery-12.jpg" alt="J-Hope ARIRANG concert finale" loading="lazy">
-<figcaption>The journey continues</figcaption>
-</figure>
+  <figure>
+    <img
+      src="https://pbs.twimg.com/media/HHCxXCLWEAAtnpu.jpg"
+      alt="J-Hope making a heart gesture"
+      loading="lazy"
+      referrerpolicy="no-referrer">
+    <figcaption>A special moment for ARMY. Fan photography: Adonis.</figcaption>
+  </figure>
 
 </div>
 </section>
 
-<!-- PHOTO SOURCE AND CREDIT -->
+<div class="jhope-quote">
+  "Hope is not only something we feel. It is something
+  we share, create and give to others."
+</div>
+
 <section class="jhope-section">
-<h2>PHOTO CREDITS & COMMUNITY SOURCES</h2>
+<h2>10 · THE LEGACY OF J-HOPE</h2>
 
 <p>
-This feature celebrates J-Hope through official
-content, media coverage and photographs shared
-by the global ARMY community. Photographs should
-be used with permission from their respective
-owners and credited appropriately.
+J-Hope's journey is a story of growth. From a young dancer
+in Gwangju to a member of one of the world's most recognised
+music groups, he has continued to develop as an artist
+without losing the energy that first defined him.
 </p>
 
-<div class="jhope-source">
-<ul>
-<li>
-<strong>Adonis (@Adonis_Hoseok)</strong> —
-<a href="https://x.com/Adonis_Hoseok" target="_blank" rel="noopener">J-Hope fansite</a>
-</li>
-<li>
-<strong>J-HOPE GLOBAL</strong> —
-<a href="https://x.com/jhopeGlobaI" target="_blank" rel="noopener">Global fan updates</a>
-</li>
-<li>
-<strong>HOPE BASE (@JHPOPBASE)</strong> —
-<a href="https://x.com/JHPOPBASE" target="_blank" rel="noopener">Fan news and photo updates</a>
-</li>
-<li>
-<strong>j-hope ♡ (@jhopecentric)</strong> —
-<a href="https://x.com/jhopecentric" target="_blank" rel="noopener">J-Hope fan community</a>
-</li>
-<li>
-<strong>BTS Official</strong> —
-<a href="https://www.instagram.com/bts.bighitofficial/" target="_blank" rel="noopener">Official BTS Instagram</a>
-</li>
-<li>
-<strong>J-Hope Official Instagram</strong> —
-<a href="https://www.instagram.com/uarmyhope/" target="_blank" rel="noopener">@uarmyhope</a>
-</li>
-</ul>
-</div>
+<p>
+His work with BTS, his solo music, his performances,
+his relationship with ARMY and his charitable contributions
+all form different parts of the same story.
+</p>
+
+<p>
+For some, J-Hope is the dancer who commands the stage.
+For others, he is the rapper, songwriter or solo artist.
+For many fans, he is simply Hobi — the person whose smile,
+energy and warmth make difficult days feel a little lighter.
+</p>
+
+<p>
+Whatever the perspective, his journey continues.
+And as BTS moves forward through the ARIRANG era,
+J-Hope remains an important part of the story.
+</p>
 </section>
 
+<section class="jhope-sources">
+<h3>PHOTO & INFORMATION SOURCES</h3>
+<p>
+Photographic sources used in this feature include Seoul Economic
+Daily, Xportsnews, News Nate and fan photography credited to Adonis.
+Images are linked to their original hosting sources and remain
+the property of their respective photographers and publishers.
+</p>
+<p>
+For republication, commercial use or permanent image hosting,
+please obtain permission from the relevant copyright owner.
+</p>
+<p>
+Additional information:
+</p>
+<ul>
+  <li><a href="https://www.bighitsmusic.com/" target="_blank" rel="noopener">BIGHIT MUSIC</a></li>
+  <li><a href="https://bighitsmusic.com/bts/tour/" target="_blank" rel="noopener">BTS WORLD TOUR 'ARIRANG'</a></li>
+  <li><a href="https://www.malaymail.com/amp/news/showbiz/2026/02/19/birthday-boy-j-hope-gives-back-big-donating-rm944000-to-children-students-and-animals-in-need/209637" target="_blank" rel="noopener">Malay Mail — Charity report</a></li>
+</ul>
+</section>
+
+<a class="jhope-back" href="index.html">
+  ← BACK TO BTS THE LEGEND
+</a>
+
 <footer class="jhope-footer">
-  <h2>J-HOPE</h2>
-  <p>THE LIGHT · THE DANCE · THE HOPE</p>
-
-  <div class="jhope-tags">
-    <span>BTS</span>
-    <span>ARMY</span>
-    <span>J-HOPE</span>
-    <span>HOPE WORLD</span>
-    <span>ARIRANG</span>
-  </div>
-
-  <p>NANIS.COM · BTS THE LEGEND · MEET THE SEVEN</p>
-  <p>A special appreciation feature celebrating J-Hope's journey.</p>
+  NANIS.COM · BTS THE LEGEND
+  <p>J-HOPE · JUNG HOSEOK</p>
+  <p>LEADING LANCE TO THE VOICE OF HUMANITY</p>
 </footer>
 
 </main>
