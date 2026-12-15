@@ -1,0 +1,1026 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#050a14">
+
+<title>Rethinking Ourselves | Shahbudin Embun </title>
+
+<meta name="description" content="Rethinking Ourselves: Daripada Jeruji Besi kepada Pemikiran Membina Negara. Analisis Shahbudin Embun terhadap karya Datuk Seri Anwar Ibrahim.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --black: #05080e;
+  --dark: #091321;
+  --panel: #0d1929;
+  --blue: #00c8ff;
+  --blue2: #087dff;
+  --gold: #d8b45a;
+  --gold2: #f6dfa0;
+  --white: #f3f5f8;
+  --muted: #aab7c8;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 15% 5%, rgba(0,130,255,.13), transparent 35%),
+    radial-gradient(ellipse at 90% 30%, rgba(0,200,255,.07), transparent 30%),
+    var(--black);
+  color: var(--white);
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.85;
+}
+
+/* HEADER */
+
+.topbar {
+  padding: 19px 6%;
+  border-bottom: 1px solid rgba(216,180,90,.4);
+  background: rgba(3,8,17,.96);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+}
+
+.brand {
+  color: var(--gold2);
+  font-weight: 800;
+  letter-spacing: 3px;
+  font-size: 19px;
+}
+
+.brand span {
+  color: var(--blue);
+}
+
+.top-label {
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* HERO */
+
+.hero {
+  max-width: 1150px;
+  margin: auto;
+  padding: 65px 20px 35px;
+  text-align: center;
+}
+
+.category {
+  display: inline-block;
+  border: 1px solid var(--blue);
+  color: var(--blue);
+  padding: 6px 17px;
+  border-radius: 30px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
+
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(38px, 6vw, 69px);
+  line-height: 1.12;
+  color: var(--gold2);
+  max-width: 1000px;
+  margin: auto;
+  text-shadow: 0 0 25px rgba(216,180,90,.17);
+}
+
+.hero h1 span {
+  color: var(--blue);
+}
+
+.hero-subtitle {
+  color: #c6d3e3;
+  max-width: 800px;
+  margin: 23px auto;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+.author {
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-top: 20px;
+}
+
+.author small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin-top: 5px;
+}
+
+/* ARTICLE */
+
+.article-container {
+  max-width: 1000px;
+  margin: 30px auto 80px;
+  padding: 0 22px;
+}
+
+.cover-image {
+  border: 1px solid rgba(0,200,255,.55);
+  padding: 5px;
+  border-radius: 12px;
+  background: linear-gradient(135deg,var(--blue),var(--gold));
+  box-shadow: 0 0 30px rgba(0,170,255,.15);
+  margin-bottom: 45px;
+}
+
+.cover-image img {
+  width: 100%;
+  display: block;
+  max-height: 580px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.article-body {
+  font-size: 14px;
+  color: #d2dbe6;
+  text-align: justify;
+}
+
+.article-body p {
+  margin-bottom: 19px;
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  line-height: 1.25;
+  color: var(--gold2);
+  margin: 55px 0 20px;
+  padding-left: 17px;
+  border-left: 3px solid var(--blue);
+  text-align: left;
+}
+
+.image-box {
+  margin: 32px 0;
+  padding: 7px;
+  background: linear-gradient(135deg,var(--blue),var(--gold));
+  border-radius: 10px;
+  box-shadow: 0 0 24px rgba(0,160,255,.13);
+}
+
+.image-box img {
+  display: block;
+  width: 100%;
+  max-height: 520px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.image-caption {
+  font-size: 10px;
+  text-align: center;
+  color: var(--gold);
+  letter-spacing: 1px;
+  padding-top: 10px;
+}
+
+/* QUOTE */
+
+.memory-box {
+  background: linear-gradient(135deg,#101d30,#080d17);
+  border: 1px solid rgba(216,180,90,.6);
+  border-radius: 12px;
+  padding: 30px;
+  margin: 35px 0;
+  box-shadow: 0 0 25px rgba(0,170,255,.07);
+}
+
+.memory-heading {
+  color: var(--gold);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.memory-box p {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 21px;
+  line-height: 1.65;
+  color: #edf3fa;
+  font-style: italic;
+}
+
+/* KEY MESSAGE */
+
+.highlight {
+  text-align: center;
+  padding: 35px 25px;
+  margin: 40px 0;
+  border-top: 1px solid var(--gold);
+  border-bottom: 1px solid var(--gold);
+  background: rgba(0,160,255,.045);
+}
+
+.highlight p {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--blue);
+  font-size: clamp(22px,4vw,32px);
+  line-height: 1.4;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* NUMBERED IDEAS */
+
+.idea {
+  background: linear-gradient(110deg,#0d1929,#080d17);
+  border: 1px solid rgba(0,200,255,.22);
+  border-radius: 9px;
+  padding: 23px;
+  margin: 17px 0;
+}
+
+.idea h3 {
+  color: var(--gold2);
+  font-size: 14px;
+  margin-bottom: 9px;
+  letter-spacing: .5px;
+}
+
+.idea p {
+  margin: 0;
+}
+
+/* LIST */
+
+.article-body ul {
+  padding-left: 25px;
+  margin: 18px 0 25px;
+}
+
+.article-body li {
+  padding-left: 5px;
+  margin-bottom: 10px;
+}
+
+/* ENDING */
+
+.closing {
+  border: 1px solid var(--gold);
+  background: linear-gradient(135deg,#111e30,#080b12);
+  border-radius: 12px;
+  padding: 30px;
+  margin-top: 40px;
+}
+
+.closing h3 {
+  color: var(--gold2);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.closing p {
+  text-align: center;
+  color: #e5edf7;
+}
+
+.signature {
+  border-top: 1px solid rgba(216,180,90,.5);
+  margin-top: 40px;
+  padding-top: 25px;
+  text-align: center;
+}
+
+.signature h3 {
+  color: var(--gold);
+  letter-spacing: 3px;
+  font-size: 17px;
+}
+
+.signature p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+/* NAVIGATION */
+
+.navigation {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 55px 0;
+}
+
+.nav-btn {
+  display: inline-block;
+  text-decoration: none;
+  padding: 13px 24px;
+  border-radius: 30px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.home-btn {
+  color: var(--black);
+  background: linear-gradient(120deg,var(--gold),var(--gold2));
+}
+
+.ad-btn {
+  color: var(--blue);
+  border: 1px solid var(--blue);
+}
+
+.nav-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 20px rgba(0,200,255,.3);
+}
+
+/* AD SPACE */
+
+.advertisement {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 35px 20px;
+  text-align: center;
+  border: 1px dashed rgba(216,180,90,.6);
+  background: rgba(8,20,35,.8);
+  border-radius: 10px;
+}
+
+.advertisement h3 {
+  color: var(--gold);
+  font-size: 12px;
+  letter-spacing: 3px;
+}
+
+.advertisement p {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+/* FOOTER */
+
+footer {
+  text-align: center;
+  background: #03060b;
+  padding: 40px 20px;
+  border-top: 1px solid rgba(0,200,255,.4);
+}
+
+.footer-brand {
+  color: var(--gold2);
+  font-size: 20px;
+  letter-spacing: 4px;
+  font-weight: 800;
+}
+
+.footer-brand span {
+  color: var(--blue);
+}
+
+footer p {
+  color: #8796a9;
+  font-size: 10px;
+  margin-top: 10px;
+}
+
+.footer-line {
+  width: 70px;
+  height: 2px;
+  background: var(--blue);
+  margin: 18px auto;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+  .topbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero {
+    padding-top: 45px;
+  }
+
+  .article-container {
+    padding: 0 16px;
+  }
+
+  .article-body {
+    font-size: 13px;
+    line-height: 1.85;
+  }
+
+  .section-title {
+    font-size: 25px;
+  }
+
+  .memory-box {
+    padding: 21px;
+  }
+
+  .memory-box p {
+    font-size: 18px;
+  }
+
+  .idea {
+    padding: 18px;
+  }
+
+  .closing {
+    padding: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="brand">NANIS<span>.COM</span></div>
+  <div class="top-label">Digital Publication | Intellectual Perspective</div>
+</header>
+
+<section class="hero">
+
+  <div class="category">POLITICAL ANALYSIS • INTELLECTUAL ARTICLE</div>
+
+  <h1>
+    RETHINKING OURSELVES:
+    <span>DARIPADA JERUJI BESI</span>
+    KEPADA PEMIKIRAN MEMBINA NEGARA
+  </h1>
+
+  <p class="hero-subtitle">
+    Sebuah karya intelektual yang lahir daripada perjalanan ilmu,
+    pengalaman kehidupan dan renungan lebih sedekad di sebalik
+    tembok penjara.
+  </p>
+
+  <div class="author">
+    OLEH: SHAHBUDIN EMBUN
+    <small>PENGANALISIS POLITIK</small>
+  </div>
+
+</section>
+
+<main class="article-container">
+
+  <div class="cover-image">
+    <img src="Uncle15.jpg"
+         alt="Shahbudin Embun - Rethinking Ourselves">
+  </div>
+
+  <article class="article-body">
+
+    <p>
+      Ada buku yang sekadar dibaca untuk menambah pengetahuan.
+      Ada buku yang menjadi rekod sejarah. Namun, terdapat juga
+      karya yang mempunyai nilai lebih besar kerana merakamkan
+      perjalanan pemikiran seseorang manusia, hasil pembacaan,
+      pengalaman dan renungan yang panjang tentang kehidupan
+      serta masa depan masyarakat.
+    </p>
+
+    <div class="image-box">
+      <img src="Uncleshahbudin.jpg"
+           alt="Kenangan Shahbudin Embun">
+    </div>
+
+    <div class="memory-box">
+      <div class="memory-heading">SEBUAH KENANGAN BERSEJARAH</div>
+
+      <p>
+        "Mac 2018, saya berkesempatan bertemu Datuk Seri Anwar
+        Ibrahim di pejabat beliau di Jalan Gasing, Petaling Jaya.
+        Saya menghadiahkan buku Diari Datuk Harun Idris di Penjara,
+        suntingan Dato' Seri Kamal Amir.
+        Hari ini, apabila membaca dan meneliti karya PMX
+        Rethinking Ourselves, saya teringat kembali pertemuan tersebut.
+        Dua karya, dua pengalaman dan satu persamaan: ilmu serta
+        pemikiran yang lahir daripada pengalaman kehidupan di sebalik
+        jeruji besi.
+        Tahniah PMX. Semoga ilmu yang dicatat terus memberi manfaat
+        kepada Malaysia dan generasi akan datang."
+      </p>
+    </div>
+
+    <p>
+      Buku Rethinking Ourselves: Justice, Reform and Ignorance in
+      Postnormal Times karya Perdana Menteri Malaysia, Datuk Seri
+      Anwar Ibrahim, merupakan sebuah karya yang wajar diberikan
+      perhatian daripada sudut tersebut.
+    </p>
+
+    <div class="image-box">
+      <img src="Pmx.jpg" alt="Datuk Seri Anwar Ibrahim">
+    </div>
+
+    <p>
+      Keistimewaan buku ini bukan semata-mata kerana penulisnya
+      merupakan Perdana Menteri Malaysia, tetapi kerana latar
+      belakang pembentukan idea dan pemikiran yang dikongsikan
+      di dalamnya.
+    </p>
+
+    <p>
+      Buku ini bukan sekadar menceritakan pengalaman seorang
+      pemimpin ketika berada di dalam penjara. Ia membawa pembaca
+      menelusuri bagaimana pembacaan, penelitian dan pemikiran
+      daripada pelbagai bidang ilmu dapat membentuk pandangan
+      mengenai keadilan, reformasi, masyarakat, tamadun dan
+      pembinaan sebuah negara.
+    </p>
+
+    <h2 class="section-title">
+      KENANGAN PERIBADI SAYA BERSAMA PMX PADA MAC 2018
+    </h2>
+
+    <p>
+      Saya mempunyai satu kenangan peribadi yang cukup istimewa
+      berkaitan pengalaman PMX ketika berada di penjara.
+    </p>
+
+    <p>
+      Pada Mac 2018, saya berkesempatan bertemu Datuk Seri Anwar
+      Ibrahim di pejabat beliau di Jalan Gasing, Petaling Jaya.
+    </p>
+
+    <p>
+      Dalam pertemuan tersebut, saya telah menghadiahkan sebuah
+      buku berjudul Diari Datuk Harun Idris di Penjara, yang
+      disunting oleh Dato' Seri Kamal Amir.
+    </p>
+
+    <div class="image-box">
+      <img src="Uncle15.jpg" alt="Kenangan peribadi Shahbudin Embun">
+    </div>
+
+    <p><strong style="color:#f6dfa0;">Mengapa saya memilih buku tersebut?</strong></p>
+
+    <p>
+      Kerana saya melihat terdapat satu persamaan yang menarik
+      antara pengalaman kehidupan dua tokoh politik ini, iaitu
+      pengalaman berada di sebalik tembok penjara.
+    </p>
+
+    <p>
+      Namun, apabila kita meneliti kedua-dua karya tersebut,
+      terdapat perbezaan yang cukup menarik dari segi pendekatan
+      dan kandungannya.
+    </p>
+
+    <p>
+      Buku Diari Datuk Harun Idris di Penjara memberikan gambaran
+      tentang perjalanan kehidupan harian Datuk Harun Idris
+      ketika berada di penjara melalui catatan peribadi beliau.
+    </p>
+
+    <div class="image-box">
+      <img src="Uncle15.jpg" alt="Diari dan kenangan penjara">
+    </div>
+
+    <div class="image-box">
+      <img src="Pmx.jpg" alt="Datuk Seri Anwar Ibrahim">
+    </div>
+
+    <p>
+      Sebaliknya, Rethinking Ourselves membawa pembaca menyelami
+      perjalanan pemikiran Anwar Ibrahim yang terbentuk melalui
+      pembacaan, penelitian dan catatan idea sepanjang tempoh
+      lebih sedekad beliau melalui pengalaman dipenjarakan.
+    </p>
+
+    <p>
+      Jika buku Datuk Harun Idris memberikan gambaran tentang
+      kehidupan harian di dalam penjara, karya Anwar Ibrahim pula
+      memperlihatkan bagaimana pengalaman tersebut menjadi ruang
+      untuk membaca, berfikir dan mengembangkan gagasan mengenai
+      masa depan manusia serta negara.
+    </p>
+
+    <p>
+      Bagi saya, inilah satu perbandingan yang cukup menarik
+      dari sudut sejarah dan perkembangan pemikiran.
+    </p>
+
+    <p>
+      Dua tokoh, dua pengalaman kehidupan dan dua bentuk catatan
+      yang mempunyai nilai tersendiri kepada sejarah negara.
+    </p>
+
+    <h2 class="section-title">
+      BUKU MENJADI TEMAN KETIKA KEBEBASAN FIZIKAL TERBATAS
+    </h2>
+
+    <p>
+      Dalam ucapan PMX pada pelancaran edisi bahasa Mandarin
+      Rethinking Ourselves pada 14 Disember 2026, beliau
+      menceritakan bagaimana kebanyakan idea dalam buku tersebut
+      bermula daripada catatan ketika berada di Sungai Buloh.
+    </p>
+
+    <p>
+      Beliau menjelaskan bahawa tempoh lebih sedekad melalui
+      pengalaman dipenjarakan tidak dihabiskan dengan hanya
+      mengenang kesukaran hidup.
+    </p>
+
+    <p>
+      Sebaliknya, buku menjadi teman beliau.
+    </p>
+
+    <p>
+      Pembacaan beliau merangkumi pelbagai bidang, antaranya
+      pemikiran Islam, sejarah Melayu, tamadun China, pemikiran
+      India, falsafah, teori ekonomi moden dan teknologi baharu.
+    </p>
+
+    <p>
+      Beliau turut menyebut pemikiran tokoh-tokoh seperti
+      Confucius, Mencius dan Laozi yang dibaca melalui karya
+      terjemahan.
+    </p>
+
+    <p>Inilah perkara yang menarik perhatian saya.</p>
+
+    <p>
+      Bayangkan seseorang yang berada dalam keterbatasan fizikal
+      tetapi masih berusaha memperluas ufuk pemikirannya dengan
+      membaca karya daripada pelbagai tamadun dan disiplin ilmu.
+    </p>
+
+    <p>
+      Daripada pembacaan tersebut, lahirlah catatan, renungan
+      dan pandangan yang kemudiannya disusun menjadi sebuah
+      karya untuk dikongsikan kepada masyarakat.
+    </p>
+
+    <div class="highlight">
+      <p>
+        PENJARA MUNGKIN MEMBATASI PERGERAKAN TUBUH,
+        TETAPI TIDAK SEMESTINYA MEMBATASI
+        PERJALANAN PEMIKIRAN.
+      </p>
+    </div>
+
+    <h2 class="section-title">
+      DARIPADA PEMBACAAN KEPADA GAGASAN MEMBANGUNKAN NEGARA
+    </h2>
+
+    <p>
+      Pada hemat saya, nilai paling penting buku ini terletak
+      pada usaha menghubungkan ilmu dengan realiti pembangunan
+      sesebuah negara.
+    </p>
+
+    <p>
+      Membaca ratusan karya daripada pelbagai bidang tidak akan
+      memberikan manfaat sepenuhnya sekiranya ilmu tersebut
+      hanya disimpan sebagai pengetahuan peribadi.
+    </p>
+
+    <p>
+      Sebaliknya, ilmu perlu dianalisis, dibandingkan,
+      diperdebatkan dan diterjemahkan kepada idea yang boleh
+      memberikan manfaat kepada masyarakat.
+    </p>
+
+    <p>
+      Inilah antara persoalan besar yang dibawa oleh
+      Rethinking Ourselves.
+    </p>
+
+    <div class="idea">
+      <h3>01. KEADILAN DAN REFORMASI</h3>
+      <p>
+        Keadilan bukan sekadar slogan politik. Ia perlu
+        diterjemahkan melalui institusi yang berintegriti,
+        pentadbiran yang bertanggungjawab serta sistem yang
+        tidak membenarkan penyalahgunaan kuasa.
+      </p>
+    </div>
+
+    <div class="idea">
+      <h3>02. TADBIR URUS DAN INTEGRITI</h3>
+      <p>
+        Buku ini menyentuh isu kelemahan tadbir urus, rasuah
+        sistemik, penyalahgunaan kuasa dan keangkuhan kuasa.
+        Ini merupakan cabaran yang perlu ditangani secara
+        serius oleh mana-mana kerajaan.
+      </p>
+    </div>
+
+    <div class="idea">
+      <h3>03. PERPADUAN DAN KEPELBAGAIAN MASYARAKAT</h3>
+      <p>
+        PMX mengangkat kepelbagaian kaum, agama dan budaya
+        Malaysia sebagai kekuatan negara. Konsep lita'arafu
+        yang disebut dalam ucapannya membawa pengertian
+        saling mengenali, memahami dan menghargai perbezaan.
+      </p>
+    </div>
+
+    <div class="idea">
+      <h3>04. PENGUASAAN ILMU DAN TEKNOLOGI</h3>
+      <p>
+        Dunia kini bergerak pantas dengan perkembangan
+        digitalisasi, kecerdasan buatan atau AI serta teknologi
+        baharu. Malaysia perlu memastikan generasi muda bukan
+        sekadar menjadi pengguna, tetapi turut mampu menguasai
+        dan menghasilkan teknologi.
+      </p>
+    </div>
+
+    <div class="idea">
+      <h3>05. IHSAN DAN NILAI KEMANUSIAAN</h3>
+      <p>
+        Kemajuan ekonomi dan teknologi tidak sepatutnya
+        menyebabkan manusia kehilangan nilai kemanusiaan.
+        Ihsan, kasih sayang dan penghormatan terhadap
+        perbezaan perlu terus menjadi asas kehidupan bermasyarakat.
+      </p>
+    </div>
+
+    <p>
+      Kesemua perkara ini menunjukkan bahawa pembangunan negara
+      bukan hanya bergantung kepada angka ekonomi, projek
+      infrastruktur atau pencapaian teknologi.
+    </p>
+
+    <p>
+      Pembangunan turut memerlukan kekuatan pemikiran, nilai
+      moral, institusi yang berfungsi dan masyarakat yang berilmu.
+    </p>
+
+    <h2 class="section-title">
+      SEBUAH KARYA YANG BERPELUANG MENJADI RUJUKAN AKADEMIK ANTARABANGSA
+    </h2>
+
+    <p>
+      Saya mempunyai pandangan bahawa Rethinking Ourselves
+      mempunyai potensi untuk terus hidup sebagai bahan rujukan
+      intelektual dalam jangka masa panjang.
+    </p>
+
+    <p>
+      Saya membayangkan buku ini bukan sahaja berada di rak
+      perpustakaan negara, malah berpeluang menjadi bahan bacaan
+      dan perbincangan di perpustakaan universiti serta institusi
+      penyelidikan di seluruh dunia.
+    </p>
+
+    <p>
+      Kandungannya juga boleh membuka ruang kajian kepada
+      mahasiswa peringkat sarjana dan kedoktoran.
+    </p>
+
+    <p>Antara bidang penyelidikan yang boleh diterokai ialah:</p>
+
+    <ul>
+      <li>Evolusi pemikiran politik dan falsafah kenegaraan Anwar Ibrahim.</li>
+      <li>Pengaruh pembacaan pelbagai tamadun terhadap gagasan pembangunan negara.</li>
+      <li>Keadilan dan reformasi institusi dalam pembinaan negara bangsa.</li>
+      <li>Peranan ilmu pengetahuan dalam membentuk kepimpinan moden.</li>
+      <li>Perpaduan masyarakat majmuk dalam menghadapi cabaran dunia pascanormal.</li>
+      <li>Hubungan antara kemajuan teknologi, keadilan sosial dan nilai kemanusiaan.</li>
+    </ul>
+
+    <p>
+      Malah, karya ini boleh menjadi bahan perbandingan akademik
+      dengan pemikiran tokoh-tokoh dunia dalam bidang politik,
+      falsafah, ekonomi dan pembangunan masyarakat.
+    </p>
+
+    <p>
+      Sudah tentu, setiap gagasan perlu dinilai secara kritis,
+      dibandingkan dengan realiti dan diuji melalui penyelidikan
+      akademik.
+    </p>
+
+    <p>
+      Namun, keluasan persoalan yang dibawa oleh buku ini
+      memberikan ruang perbahasan yang cukup besar.
+    </p>
+
+    <p>
+      Sebuah buku yang baik bukan sekadar dibaca, tetapi mampu
+      mencetuskan pemikiran, perdebatan dan penyelidikan untuk
+      generasi berikutnya.
+    </p>
+
+    <h2 class="section-title">
+      PESANAN KEPADA GENERASI MUDA: JADIKAN MEMBACA SEBAGAI BUDAYA
+    </h2>
+
+    <p>
+      Satu perkara yang cukup menarik daripada ucapan PMX ialah
+      pesanan beliau supaya masyarakat tidak sekadar membeli
+      dan mengumpulkan buku tanpa membacanya.
+    </p>
+
+    <p>
+      Beliau sendiri menyebut bahawa buku menjadi teman sepanjang
+      tempoh beliau berada di penjara.
+    </p>
+
+    <p>
+      Pesanan ini amat relevan kepada generasi muda Malaysia.
+    </p>
+
+    <p>
+      Kita tidak boleh mengharapkan lahirnya masyarakat berilmu
+      sekiranya budaya membaca tidak diberikan keutamaan.
+    </p>
+
+    <p>
+      Anak-anak muda perlu dibiasakan membaca karya sejarah,
+      falsafah, ekonomi, sains, teknologi dan pemikiran pelbagai
+      tamadun.
+    </p>
+
+    <p>
+      Mereka juga perlu dididik supaya berani mengemukakan
+      soalan, menilai sesuatu pandangan dan membuat penelitian
+      berdasarkan fakta.
+    </p>
+
+    <p>
+      Dalam era kecerdasan buatan dan perubahan teknologi
+      yang begitu pantas, kemampuan berfikir secara kritis
+      merupakan satu keperluan yang tidak boleh diabaikan.
+    </p>
+
+    <p>
+      Ilmu bukan untuk menjadikan seseorang berasa lebih tinggi
+      daripada orang lain, tetapi untuk membolehkan manusia
+      memberikan sumbangan yang lebih bermakna kepada masyarakat.
+    </p>
+
+    <h2 class="section-title">
+      TAHNIAH PMX: ILMU YANG DICATAT AKAN TERUS HIDUP MERENTASI ZAMAN
+    </h2>
+
+    <p>
+      Saya ingin merakamkan setinggi-tinggi penghargaan dan
+      tahniah kepada Datuk Seri Anwar Ibrahim atas penerbitan
+      karya Rethinking Ourselves serta usaha memperluas
+      jangkauannya melalui edisi bahasa Mandarin.
+    </p>
+
+    <p>
+      Saya juga melihat pelancaran edisi tersebut sebagai
+      satu peluang untuk memperkenalkan gagasan dan pemikiran
+      seorang pemimpin Malaysia kepada kelompok pembaca yang
+      lebih luas.
+    </p>
+
+    <p>
+      Apa yang lebih penting ialah kesediaan untuk berkongsi
+      pemikiran, membuka ruang perbahasan dan mengajak masyarakat
+      menilai semula cara kita membina negara.
+    </p>
+
+    <p>
+      Bagi saya, pengalaman peribadi bertemu PMX pada Mac 2018
+      dan menghadiahkan buku Diari Datuk Harun Idris di Penjara
+      kini mempunyai satu nilai kenangan yang tersendiri apabila
+      saya meneliti karya baharu beliau ini.
+    </p>
+
+    <p>
+      Pertemuan itu mengingatkan saya bahawa buku bukan sekadar
+      himpunan helaian kertas dan tulisan.
+    </p>
+
+    <p>
+      Buku boleh menjadi rakaman sejarah, teman perjalanan hidup,
+      sumber kekuatan pemikiran dan wadah untuk menyampaikan ilmu
+      kepada generasi akan datang.
+    </p>
+
+    <div class="highlight">
+      <p>
+        TAHNIAH PMX. WALAUPUN DI MANA ANDA BERADA,
+        ANDA TETAP MEMANFAATKAN MASA UNTUK MEMBACA,
+        BERFIKIR, MENCATAT DAN MENGHASILKAN SESUATU
+        YANG BOLEH MEMBERIKAN MANFAAT KEPADA NEGARA.
+      </p>
+    </div>
+
+    <p>
+      Jawatan dan kedudukan seseorang pemimpin mungkin berubah
+      mengikut perjalanan sejarah, tetapi ilmu yang bermanfaat
+      berpeluang terus hidup dan diwariskan kepada generasi
+      seterusnya.
+    </p>
+
+    <p>
+      Mudah-mudahan Rethinking Ourselves menjadi sebuah karya
+      yang terus dibaca, diteliti, dibahaskan dan dikaji di
+      perpustakaan serta universiti, bukan sahaja di Malaysia
+      tetapi juga di persada antarabangsa.
+    </p>
+
+    <p>
+      Kerana akhirnya, sebuah negara yang hebat bukan hanya
+      dibina dengan kekayaan material, tetapi juga melalui
+      kekuatan ilmu, kematangan pemikiran, keadilan dan
+      nilai kemanusiaan.
+    </p>
+
+    <div class="highlight">
+      <p>
+        ILMU ADALAH WARISAN.<br>
+        PEMIKIRAN ADALAH KEKUATAN.<br>
+        DAN MASA DEPAN NEGARA BERGANTUNG KEPADA
+        KEBIJAKSANAAN GENERASI YANG AKAN MEWARISINYA.
+      </p>
+    </div>
+
+    <div class="signature">
+      <h3>SHAHBUDIN EMBUN</h3>
+      <p>Penganalisis Politik</p>
+      <p>
+        Catatan peribadi dan analisis terhadap karya
+        Rethinking Ourselves oleh Datuk Seri Anwar Ibrahim.
+      </p>
+    </div>
+
+  </article>
+
+  <div class="navigation">
+
+    <a class="nav-btn home-btn"
+       href="https://naniscommunication.com">
+       ← KEMBALI KE PENERBIT
+    </a>
+
+    <a class="nav-btn ad-btn" href="https://naniscommunication.com/advertise-with-us.html">
+       RUANG IKLAN NANIS COMMUNICATION
+    </a>
+
+  </div>
+
+  <section class="advertisement" id="https://www.facebook.com/cikmimpi.07">
+    <section class="advertisement" id="https://www.tiktok.com/@ipk.media">
+    <h3>ADVERTISEMENT • NANIS COMMUNICATION</h3>
+  </section>
+
+</main>
+
+<footer>
+
+  <div class="footer-brand">
+    NANIS<span>.COM</span>
+  </div>
+
+  <div class="footer-line"></div>
+
+  <p>
+    DIGITAL PUBLICATION • MEDIA • KNOWLEDGE • HUMANITY
+  </p>
+
+  <p>
+    Powered by Nanis Communication
+  </p>
+
+  <p>
+    © 2026 Nanis Communication. All Rights Reserved.
+  </p>
+
+</footer>
+
+</body>
+</html>
