@@ -1,33 +1,792 @@
 
-<article class="nc-card">
-    <a href="artikel-tahfiz-uec.html">
-        <img
-            src="Uncle-16-12.jpg"
-            alt="Jangan Rendahkan Martabat Anak-Anak Tahfiz Demi Mengangkat UEC"
-            class="nc-card-image"
-        >
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jangan Rendahkan Martabat Anak-Anak Tahfiz Demi Mengangkat UEC | Nanis Communication</title>
+
+<meta name="description" content="Analisis Shahbudin Embun mengenai pendidikan tahfiz, UEC, pendidikan profesional dan masa depan pendidikan Malaysia.">
+
+<style>
+:root {
+    --blue: #00cfff;
+    --blue-dark: #06172b;
+    --yellow: #ffe600;
+    --green: #39ff88;
+    --red: #ff465f;
+    --white: #edf7ff;
+    --muted: #a9bfd3;
+    --panel: #0b1d32;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background:
+        radial-gradient(ellipse at top, #102e4d 0%, #061426 45%, #020811 100%);
+    color: var(--white);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.85;
+}
+
+/* HEADER */
+
+.site-header {
+    background: rgba(2, 10, 22, 0.96);
+    border-bottom: 2px solid var(--blue);
+    padding: 18px 15px;
+    text-align: center;
+    box-shadow: 0 0 18px rgba(0,207,255,0.2);
+}
+
+.brand {
+    color: var(--yellow);
+    font-size: 27px;
+    font-weight: 900;
+    letter-spacing: 3px;
+    text-decoration: none;
+    text-shadow: 0 0 12px rgba(255,230,0,0.45);
+}
+
+.brand-sub {
+    color: var(--blue);
+    font-size: 10px;
+    letter-spacing: 4px;
+    margin-top: 4px;
+}
+
+/* HERO */
+
+.hero {
+    max-width: 1050px;
+    margin: 35px auto 20px;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.category {
+    display: inline-block;
+    border: 1px solid var(--green);
+    color: var(--green);
+    padding: 5px 17px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 10px rgba(57,255,136,0.18);
+}
+
+.hero h1 {
+    color: var(--yellow);
+    font-size: clamp(25px, 4vw, 42px);
+    line-height: 1.3;
+    font-weight: 900;
+    text-shadow: 0 0 14px rgba(255,230,0,0.2);
+    margin-bottom: 20px;
+}
+
+.hero-line {
+    width: 100px;
+    height: 3px;
+    background: var(--blue);
+    margin: 20px auto;
+    box-shadow: 0 0 12px var(--blue);
+}
+
+.byline {
+    color: var(--blue);
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.byline span {
+    color: var(--muted);
+    font-weight: normal;
+}
+
+/* ARTICLE */
+
+.article-container {
+    max-width: 950px;
+    margin: 0 auto 50px;
+    padding: 0 18px;
+}
+
+.article-shell {
+    background: linear-gradient(145deg, #0c2037, #071321);
+    border: 1px solid rgba(0,207,255,0.35);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 0 30px rgba(0,0,0,0.4);
+}
+
+.cover-image {
+    width: 100%;
+    display: block;
+    max-height: 560px;
+    object-fit: cover;
+    background: #071321;
+}
+
+.article-body {
+    padding: 35px clamp(18px, 5vw, 48px);
+    font-size: 16px;
+}
+
+.article-body p {
+    margin-bottom: 19px;
+    text-align: justify;
+}
+
+.article-body strong {
+    color: var(--yellow);
+}
+
+.section-title {
+    color: var(--blue);
+    font-size: 20px;
+    font-weight: 900;
+    line-height: 1.5;
+    margin: 35px 0 18px;
+    padding: 13px 16px;
+    border-left: 4px solid var(--yellow);
+    background: rgba(0,207,255,0.07);
+    text-shadow: 0 0 8px rgba(0,207,255,0.2);
+}
+
+.image-box {
+    margin: 30px auto;
+    text-align: center;
+}
+
+.image-box img {
+    width: 100%;
+    max-width: 700px;
+    max-height: 480px;
+    object-fit: contain;
+    border: 1px solid rgba(0,207,255,0.6);
+    border-radius: 10px;
+    box-shadow: 0 0 18px rgba(0,207,255,0.12);
+}
+
+.highlight {
+    border: 1px solid rgba(57,255,136,0.6);
+    border-left: 4px solid var(--green);
+    padding: 20px;
+    margin: 30px 0;
+    background: rgba(57,255,136,0.055);
+    border-radius: 8px;
+    color: var(--green);
+    font-weight: bold;
+    text-align: center;
+}
+
+.idea {
+    border-left: 3px solid var(--red);
+    padding: 15px 20px;
+    margin: 25px 0;
+    background: rgba(255,70,95,0.06);
+    color: var(--white);
+    font-weight: bold;
+}
+
+.closing {
+    margin-top: 35px;
+    padding: 25px;
+    background: rgba(0,207,255,0.06);
+    border: 1px solid rgba(0,207,255,0.3);
+    border-radius: 12px;
+}
+
+.closing p {
+    margin-bottom: 15px;
+}
+
+.signature {
+    margin-top: 35px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(0,207,255,0.3);
+}
+
+.signature strong {
+    color: var(--yellow);
+    font-size: 19px;
+}
+
+.signature span {
+    color: var(--blue);
+    font-size: 13px;
+}
+
+/* NAVIGATION */
+
+.navigation {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.nav-btn {
+    display: inline-block;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin: 7px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.home-btn {
+    color: #00121c;
+    background: var(--blue);
+    box-shadow: 0 0 13px rgba(0,207,255,0.3);
+}
+
+.ad-btn {
+    color: #161300;
+    background: var(--yellow);
+    box-shadow: 0 0 13px rgba(255,230,0,0.25);
+}
+
+.nav-btn:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.15);
+}
+
+/* ADVERTISEMENT */
+
+.advertisement {
+    max-width: 900px;
+    margin: 0 auto 40px;
+    padding: 28px 20px;
+    text-align: center;
+    border: 1px dashed var(--yellow);
+    border-radius: 12px;
+    background: rgba(255,230,0,0.035);
+}
+
+.advertisement h3 {
+    color: var(--yellow);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.advertisement p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* SOCIAL */
+
+.social-links {
+    text-align: center;
+    padding: 20px 12px 35px;
+}
+
+.social-links h3 {
+    color: var(--green);
+    font-size: 15px;
+    margin-bottom: 18px;
+    letter-spacing: 2px;
+}
+
+.social-links a {
+    display: inline-block;
+    color: var(--white);
+    text-decoration: none;
+    border: 1px solid rgba(0,207,255,0.5);
+    padding: 9px 14px;
+    border-radius: 25px;
+    margin: 5px;
+    font-size: 12px;
+}
+
+.social-links a:hover {
+    color: var(--yellow);
+    border-color: var(--yellow);
+}
+
+/* FOOTER */
+
+footer {
+    background: #020811;
+    border-top: 2px solid var(--blue);
+    text-align: center;
+    padding: 28px 15px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+footer strong {
+    color: var(--yellow);
+    letter-spacing: 2px;
+}
+
+footer p {
+    margin-top: 7px;
+}
+
+@media(max-width:600px) {
+
+    .brand {
+        font-size: 22px;
+    }
+
+    .hero {
+        margin-top: 20px;
+        padding: 20px 15px;
+    }
+
+    .article-body {
+        padding: 23px 17px;
+        font-size: 15px;
+        line-height: 1.8;
+    }
+
+    .section-title {
+        font-size: 17px;
+    }
+
+    .article-body p {
+        text-align: left;
+    }
+
+    .cover-image {
+        max-height: 350px;
+    }
+
+    .nav-btn {
+        display: block;
+        max-width: 280px;
+        margin: 10px auto;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="site-header">
+    <a href="https://naniscommunication.com" class="brand">
+        NANIS.COM
     </a>
+    <div class="brand-sub">
+        NANIS COMMUNICATION | DIGITAL PUBLICATION
+    </div>
+</header>
 
-    <div class="nc-card-content">
+<section class="hero">
 
-        <span class="nc-tag">ANALISIS POLITIK</span>
+    <div class="category">ANALISIS POLITIK</div>
 
-        <h3 class="nc-card-title">
-            JANGAN RENDAHKAN MARTABAT ANAK-ANAK TAHFIZ DEMI MENGANGKAT UEC: ILMU BUKAN MEDAN PERGADUHAN, AGAMA BUKAN PENGHALANG KEMAJUAN
-        </h3>
+    <h1>
+        JANGAN RENDAHKAN MARTABAT ANAK-ANAK TAHFIZ DEMI MENGANGKAT UEC: ILMU BUKAN MEDAN PERGADUHAN, AGAMA BUKAN PENGHALANG KEMAJUAN
+    </h1>
 
-        <p class="nc-excerpt">
-            Pendidikan tahfiz dan UEC tidak sepatutnya dijadikan medan perbandingan yang merendahkan mana-mana aliran pendidikan. Malaysia memerlukan generasi berilmu, berkemahiran dan berakhlak tanpa perlu memilih antara agama dengan kemajuan.
+    <div class="hero-line"></div>
+
+    <div class="byline">
+        OLEH: SHAHBUDIN EMBUN
+        <br>
+        <span>Penganalisis Politik</span>
+    </div>
+
+</section>
+
+<main class="article-container">
+
+<article class="article-shell">
+
+    <img
+        src="Uncle-16-12.jpg"
+        alt="Shahbudin Embun - Analisis pendidikan tahfiz dan UEC"
+        class="cover-image"
+    >
+
+    <div class="article-body">
+
+        <p>
+        Kenyataan Dato' Latt Shariman Abdullah mengenai isu perbandingan sijil tahfiz dengan Unified Examination Certificate (UEC) merupakan satu teguran yang wajar diberikan perhatian serius oleh seluruh masyarakat Malaysia.
         </p>
 
-        <div class="views">
-            <span class="globe-pulse"></span>
-            Oleh: Shahbudin Embun | Penganalisis Politik
+        <p>
+        Saya bersetuju dengan asas pandangan beliau bahawa seseorang yang mengaku dirinya liberal, terbuka dan menghormati kepelbagaian sepatutnya menunjukkan sikap yang sama terhadap semua aliran pendidikan, termasuk pendidikan berteraskan al-Quran.
+        </p>
+
+        <p>
+        Persoalannya, mengapa perlu merendahkan pendidikan tahfiz untuk mengangkat kedudukan UEC?
+        </p>
+
+        <p>
+        Mengapa kejayaan anak-anak yang menghafaz 30 juzuk al-Quran perlu dipersoalkan dari sudut kecerdasan intelektual hanya kerana mereka memilih laluan pendidikan yang berbeza?
+        </p>
+
+
+        <h2 class="section-title">
+        PERTAMA: PERBANDINGAN YANG TIDAK ADIL
+        </h2>
+
+        <p>
+        Saya melihat perbandingan antara sijil tahfiz dengan UEC sebagai satu perbandingan yang tidak tepat sekiranya kedua-duanya dinilai berdasarkan satu ukuran yang sama.
+        </p>
+
+        <p>
+        UEC merupakan kelayakan peperiksaan akademik, manakala pendidikan tahfiz memberikan penekanan kepada hafazan dan penguasaan al-Quran. Kedua-duanya mempunyai pendekatan, kurikulum dan matlamat tersendiri.
+        </p>
+
+        <p>
+        Kita tidak menolak pencapaian pelajar UEC. Ramai dalam kalangan mereka berjaya dalam bidang profesional dan akademik. Mereka wajar diberikan penghormatan.
+        </p>
+
+        <p>
+        Namun, penghormatan yang sama juga mesti diberikan kepada anak-anak tahfiz.
+        </p>
+
+        <p>
+        Menghafaz al-Quran memerlukan disiplin, ketekunan, daya ingatan, kesabaran dan pengorbanan yang besar. Ia bukan pencapaian yang boleh dipandang ringan.
+        </p>
+
+        <p>
+        Lebih penting, tidak ada asas untuk membuat kesimpulan bahawa pelajar tahfiz mempunyai IQ lebih rendah daripada pelajar UEC tanpa kajian saintifik yang sahih.
+        </p>
+
+
+        <div class="image-box">
+            <img src="Uncle1-6.jpeg"
+                 alt="Shahbudin Embun - Perbandingan pendidikan">
         </div>
 
-        <a href="artikel-tahfiz-uec.html" class="nc-btn">
-            BACA ARTIKEL PENUH →
-        </a>
+
+        <h2 class="section-title">
+        KEDUA: PENGALAMAN KELUARGA SAYA SENDIRI MEMBUKTIKAN PENDIDIKAN TIDAK SEPATUTNYA MEMECAH-BELAHKAN KITA
+        </h2>
+
+        <p>
+        Saya sendiri datang daripada latar belakang pendidikan aliran sekular, bermula dari sekolah rendah hingga sekolah menengah.
+        </p>
+
+        <p>
+        Allahyarham abang saya, bekas Senator Dahlan Embun, pula mendapat pendidikan di Stella Maris School, Kangar, dan Derma English School, Kangar, sebelum melanjutkan pengajian ke Australian National University, Canberra.
+        </p>
+
+        <p>
+        Beliau kembali ke tanah air dengan pengalaman dan pendidikan antarabangsa, tetapi tidak pernah menjadikan latar belakang pendidikannya sebagai alasan untuk menghina bangsa sendiri, agama sendiri atau sistem pendidikan negara.
+        </p>
+
+        <p>Inilah perkara yang perlu kita fahami.</p>
+
+        <p>
+        Pendidikan Inggeris tidak menjadikan seseorang itu kurang Melayu. Pendidikan profesional tidak menjadikan seseorang itu perlu menjauhkan diri daripada agama. Begitu juga pendidikan tahfiz tidak menghalang seseorang daripada menjadi doktor, jurutera, saintis, juruterbang atau pemimpin negara.
+        </p>
+
+        <div class="highlight">
+            Kita boleh menjadi moden tanpa kehilangan jati diri.
+            <br><br>
+            Kita boleh menguasai ilmu dunia tanpa mengabaikan tuntutan agama.
+        </div>
+
+        <p>
+        Itulah keseimbangan yang sepatutnya dibina dalam masyarakat Malaysia.
+        </p>
+
+
+        <h2 class="section-title">
+        KETIGA: AGENDA MARA DAN PERANAN DATO' SERI DR AHMAD ZAHID HAMIDI
+        </h2>
+
+        <p>
+        Saya juga ingin menyentuh usaha memperkasakan pendidikan tahfiz dan pendidikan profesional yang diberikan perhatian dalam agenda pendidikan MARA.
+        </p>
+
+        <p>
+        Timbalan Perdana Menteri, YAB Dato' Seri Dr Ahmad Zahid Hamidi, selaku Menteri Kemajuan Desa dan Wilayah yang menyelia MARA, perlu terus diberikan sokongan dalam usaha memperluas peluang pendidikan kepada anak-anak Bumiputera.
+        </p>
+
+        <p>
+        Pengerusi MARA, Datuk Dr Asyraf Wajdi Dusuki, juga memainkan peranan penting dalam memperkukuh agenda tersebut.
+        </p>
+
+        <p>
+        Kita tidak boleh membina masa depan anak bangsa dengan hanya memilih satu aliran pendidikan dan mengetepikan aliran yang lain.
+        </p>
+
+        <p>
+        Pendekatan menggabungkan pendidikan agama dengan bidang Sains, Teknologi, Kejuruteraan dan Matematik (STEM) merupakan satu usaha yang perlu diperkasakan.
+        </p>
+
+        <p>
+        Jika anak-anak tahfiz mempunyai kelayakan akademik, memenuhi syarat dan menunjukkan kemampuan, mengapa mereka tidak boleh diberikan peluang untuk mengikuti program kadet juruterbang MARA?
+        </p>
+
+        <p>
+        Adakah menghafaz al-Quran menyebabkan seseorang itu tidak layak mempelajari ilmu penerbangan?
+        </p>
+
+        <p>
+        Adakah seorang hafiz tidak boleh menjadi jurutera, doktor atau pakar teknologi?
+        </p>
+
+        <div class="idea">
+            Jawapannya sudah tentu tidak!
+            <br><br>
+            Kita sepatutnya membuka lebih banyak ruang dan peluang kepada anak-anak ini, bukannya menutup pintu masa depan mereka melalui persepsi dan prejudis.
+        </div>
+
+
+        <div class="image-box">
+            <img src="Uncle-16.jpg"
+                 alt="Shahbudin Embun - Pendidikan dan agenda MARA">
+        </div>
+
+
+        <h2 class="section-title">
+        KEEMPAT: JANGAN GUNAKAN LABEL LIBERAL UNTUK MENUTUP SIKAP TIDAK MENGHORMATI ORANG LAIN
+        </h2>
+
+        <p>
+        Saya tertarik dengan hujah Dato' Latt Shariman bahawa liberalisme yang sebenar sepatutnya berasaskan keterbukaan, toleransi dan penghormatan terhadap hak individu.
+        </p>
+
+        <p>
+        Seseorang bebas mempunyai pandangan dan kritikan terhadap dasar pendidikan negara. Tetapi kebebasan bersuara datang bersama tanggungjawab untuk menghormati orang lain.
+        </p>
+
+        <p>
+        Jika kita mahu masyarakat menghormati UEC, kita juga perlu menghormati tahfiz.
+        </p>
+
+        <p>
+        Jika kita mahu pelajar daripada aliran pendidikan Cina diberikan peluang untuk berjaya, kita juga perlu memberikan peluang yang adil kepada pelajar aliran agama.
+        </p>
+
+        <p>
+        Jangan sampai wujud persepsi bahawa ada pihak yang hanya mempertahankan kepelbagaian pendidikan apabila ia menguntungkan kelompok tertentu, tetapi memperlekehkan pendidikan agama apabila tidak sehaluan dengan pandangan mereka.
+        </p>
+
+        <p>
+        Ini bukan soal siapa lebih hebat. Ini soal kematangan dan keadilan dalam menilai ilmu.
+        </p>
+
+
+        <div class="image-box">
+            <img src="Uncle16.jpg"
+                 alt="Shahbudin Embun - Kepelbagaian pendidikan">
+        </div>
+
+
+        <h2 class="section-title">
+        KELIMA: PENDIDIKAN AGAMA DAN KEMAJUAN NEGARA MESTI BERJALAN SEIRING
+        </h2>
+
+        <p>
+        Saya ingin mengingatkan bahawa tamadun Islam pernah melahirkan ramai ilmuwan yang menguasai pelbagai bidang ilmu, termasuk matematik, perubatan, astronomi, falsafah dan kejuruteraan.
+        </p>
+
+        <p>
+        Agama tidak sepatutnya dilihat sebagai penghalang kemajuan.
+        </p>
+
+        <p>
+        Sebaliknya, nilai agama boleh membentuk manusia yang berdisiplin, amanah, berintegriti dan mempunyai tanggungjawab sosial.
+        </p>
+
+        <p>
+        Malaysia memerlukan golongan profesional yang bukan sahaja bijak, tetapi juga mempunyai akhlak dan prinsip.
+        </p>
+
+        <p>
+        Kita memerlukan doktor yang berilmu, jurutera yang amanah, juruterbang yang berdisiplin dan pemimpin yang mempunyai nilai kemanusiaan.
+        </p>
+
+        <p>
+        Justeru, pendidikan tahfiz yang diperkukuhkan dengan pendidikan akademik dan kemahiran profesional merupakan satu potensi besar untuk masa depan negara.
+        </p>
+
+
+        <h2 class="section-title">
+        KEENAM: SAYA BIMBANG KENYATAAN SEDEMIKIAN MEMBENTUK PERSEPSI BURUK TERHADAP DASAR PENDIDIKAN NEGARA
+        </h2>
+
+        <p>
+        Saya ingin menyatakan kebimbangan bahawa kenyataan yang memperlekehkan pendidikan tahfiz boleh menimbulkan persepsi negatif dalam kalangan masyarakat, termasuk di luar negara.
+        </p>
+
+        <p>
+        Saya sendiri mempunyai rakan-rakan di United Kingdom yang turut mempersoalkan nada kenyataan tersebut kerana ia seolah-olah merendahkan satu kelompok masyarakat yang memilih pendidikan berteraskan agama.
+        </p>
+
+        <p>
+        Kita tidak mahu perdebatan pendidikan menjadi pertelingkahan kaum dan agama.
+        </p>
+
+        <p>
+        Kita juga tidak mahu isu UEC digunakan untuk membina tanggapan bahawa pendidikan agama berada pada kedudukan yang lebih rendah.
+        </p>
+
+        <p>
+        Sebarang kelemahan dalam sistem tahfiz, jika ada, hendaklah dikenal pasti melalui kajian dan diperbaiki melalui dasar yang berkesan.
+        </p>
+
+        <p>
+        Kita boleh mengkritik kurikulum, memperbaiki sistem pengiktirafan sijil dan memperluas peluang pekerjaan tanpa menghina para pelajar serta institusi pendidikan berkenaan.
+        </p>
+
+        <p>
+        Itulah cara orang yang benar-benar berpendidikan menyelesaikan masalah.
+        </p>
+
+
+        <h2 class="section-title">
+        PENUTUP: JANGAN PAKSA KITA MEMILIH ANTARA ILMU DAN AGAMA
+        </h2>
+
+        <p>
+        Saya ingin menegaskan bahawa Malaysia tidak memerlukan pertarungan antara UEC dengan tahfiz.
+        </p>
+
+        <p>
+        Malaysia memerlukan sistem pendidikan yang melahirkan generasi berilmu, berkemahiran, berakhlak dan mempunyai semangat patriotisme.
+        </p>
+
+        <p>
+        Kepada saudara Shamsul Saad dan semua pihak yang terlibat dalam perbahasan ini, saya berharap isu tersebut dapat dibincangkan secara lebih matang dan berasaskan fakta.
+        </p>
+
+        <p>
+        Jika ada pandangan yang berbeza, kemukakan hujah dan bukti. Jika ada kelemahan, kemukakan cadangan penambahbaikan.
+        </p>
+
+        <p>
+        Jangan memperkecilkan kemampuan anak-anak tahfiz hanya kerana mereka memilih jalan pendidikan yang berbeza.
+        </p>
+
+        <p>
+        Saya juga berharap YAB Dato' Seri Dr Ahmad Zahid Hamidi dan Datuk Dr Asyraf Wajdi Dusuki akan terus memperkukuhkan agenda pendidikan MARA yang memberi ruang kepada anak-anak Bumiputera menguasai ilmu agama, akademik, teknologi dan kemahiran profesional.
+        </p>
+
+        <div class="closing">
+
+            <p>
+            Akhir sekali, saya ingin mengulangi satu prinsip:
+            </p>
+
+            <div class="highlight">
+                JANGAN KITA MENGANGKAT SATU SISTEM PENDIDIKAN DENGAN CARA MERENDAHKAN SISTEM YANG LAIN.
+            </div>
+
+            <p>
+            Kita boleh menjadi bangsa yang maju tanpa meninggalkan agama.
+            </p>
+
+            <p>
+            Kita boleh menjadi profesional bertaraf dunia tanpa melupakan al-Quran.
+            </p>
+
+            <p>
+            Dan kita boleh menjadi masyarakat yang liberal dalam erti kata terbuka dan bertoleransi tanpa menghina kepercayaan orang lain.
+            </p>
+
+            <p>
+            Agama bukan musuh kemajuan. Ilmu bukan musuh agama. Kedua-duanya boleh menjadi asas untuk membina Malaysia yang lebih kuat dan bermaruah.
+            </p>
+
+        </div>
+
+        <div class="signature">
+            <strong>SHAHBUDIN EMBUN</strong>
+            <br>
+            <span>Penganalisis Politik</span>
+        </div>
 
     </div>
 </article>
+
+</main>
+
+
+<!-- NAVIGATION -->
+
+<div class="navigation">
+
+    <a href="https://naniscommunication.com"
+       class="nav-btn home-btn">
+       ← KEMBALI KE HALAMAN PENERBIT
+    </a>
+
+    <a href="#iklan"
+       class="nav-btn ad-btn">
+       IKLAN MEDIA NANIS.COM
+    </a>
+
+</div>
+
+
+<!-- ADVERTISEMENT -->
+
+<section class="advertisement" id="iklan">
+
+    <h3>IKLAN & KERJASAMA MEDIA</h3>
+
+    <p>
+    Ruang pengiklanan, penerbitan digital dan kerjasama media bersama Nanis Communication.
+    </p>
+
+    <p style="color:#ffe600; margin-top:12px;">
+    NANIS COMMUNICATION | DIGITAL MEDIA & PUBLICATION
+    </p>
+
+</section>
+
+
+<!-- SOCIAL MEDIA -->
+
+<section class="social-links">
+
+    <h3>CONNECT WITH NANIS</h3>
+
+    <a href="https://www.facebook.com/naniscommunication"
+       target="_blank" rel="noopener">
+       NANIS COMMUNICATION
+    </a>
+
+    <a href="https://www.facebook.com/cikmimpi.07"
+       target="_blank" rel="noopener">
+       CIK MIMPI
+    </a>
+
+    <a href="https://www.tiktok.com/@ipk.media"
+       target="_blank" rel="noopener">
+       IPK MEDIA
+    </a>
+
+</section>
+
+
+<footer>
+
+    <strong>NANIS COMMUNICATION</strong>
+
+    <p>
+    Digital Publication | Media | Information | Technology
+    </p>
+
+    <p>
+    © 2026 Nanis Communication. All Rights Reserved.
+    </p>
+
+</footer>
+
+</body>
+</html>
