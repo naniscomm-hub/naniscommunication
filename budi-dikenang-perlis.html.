@@ -1,0 +1,409 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Budi Dikenang, Jasa Dihargai | Nanis Communication</title>
+
+<meta name="description" content="Penghargaan Shahbudin Embun terhadap pembangunan Perlis, peruntukan RM677.75 juta dan komitmen PMX kepada negeri Perlis.">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #050914;
+    color: #e9f4ff;
+    font-family: Arial, sans-serif;
+    line-height: 1.85;
+}
+
+.article-container {
+    width: 94%;
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 28px;
+    background: linear-gradient(145deg,#09172b,#07101c,#101326);
+    border: 1px solid #00cfff;
+    border-radius: 18px;
+    box-shadow:
+        0 0 12px rgba(0,195,255,.4),
+        0 0 28px rgba(0,195,255,.12);
+}
+
+.brand {
+    text-align: center;
+    color: #00d9ff;
+    font-size: 14px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-shadow: 0 0 12px #00cfff;
+}
+
+.top-line {
+    height: 3px;
+    background: linear-gradient(
+        90deg,
+        #00d9ff,
+        #00ff85,
+        #ff3030,
+        #ffe600
+    );
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.article-title {
+    color: #ffe600;
+    font-size: clamp(25px,4vw,39px);
+    line-height: 1.3;
+    text-align: center;
+    font-weight: 900;
+    text-shadow: 0 0 12px rgba(255,230,0,.35);
+    margin-bottom: 18px;
+}
+
+.article-author {
+    text-align: center;
+    color: #00e5ff;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.hero-image {
+    width: 100%;
+    max-height: 550px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 30px;
+    border-radius: 13px;
+    border: 2px solid #00d9ff;
+    box-shadow: 0 0 18px rgba(0,217,255,.35);
+}
+
+.article-body {
+    font-size: 16px;
+    color: #e4edf7;
+    text-align: justify;
+}
+
+.article-body p {
+    margin: 0 0 20px;
+}
+
+.section-title {
+    color: #00ff91;
+    font-size: 21px;
+    line-height: 1.4;
+    margin: 35px 0 18px;
+    padding: 12px 15px;
+    border-left: 4px solid #00ff91;
+    background: rgba(0,255,145,.07);
+    text-shadow: 0 0 10px rgba(0,255,145,.35);
+}
+
+.highlight {
+    color: #ffe600;
+    font-weight: bold;
+}
+
+.red-highlight {
+    color: #ff5151;
+    font-weight: bold;
+}
+
+.quote-box {
+    padding: 20px;
+    margin: 25px 0;
+    background: rgba(255,230,0,.06);
+    border-left: 4px solid #ffe600;
+    color: #fff0a0;
+    font-style: italic;
+    border-radius: 8px;
+}
+
+.final-message {
+    text-align: center;
+    color: #ffe600;
+    font-weight: bold;
+    font-size: 19px;
+    line-height: 2;
+    margin: 30px 0;
+    text-shadow: 0 0 10px rgba(255,230,0,.3);
+}
+
+.author-sign {
+    border-top: 1px solid #00d9ff;
+    padding-top: 22px;
+    margin-top: 30px;
+    color: #00e5ff;
+    font-weight: bold;
+    text-align: right;
+}
+
+.article-footer {
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 2px solid #00d9ff;
+    text-align: center;
+}
+
+.article-footer p {
+    color: #00ff91;
+    font-size: 13px;
+    letter-spacing: 2px;
+}
+
+.back-button {
+    display: inline-block;
+    margin: 15px 5px;
+    padding: 12px 24px;
+    color: #050914;
+    background: linear-gradient(90deg,#00d9ff,#00ff91);
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 0 14px rgba(0,217,255,.35);
+}
+
+.back-button:hover {
+    background: #ffe600;
+    box-shadow: 0 0 18px #ffe600;
+}
+
+@media(max-width:600px) {
+    .article-container {
+        width: 96%;
+        padding: 17px;
+        margin: 15px auto;
+    }
+
+    .article-body {
+        font-size: 15px;
+    }
+
+    .section-title {
+        font-size: 18px;
+    }
+
+    .hero-image {
+        max-height: 420px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="article-container">
+
+<div class="brand">
+NANIS COMMUNICATION | IPK MEDIA
+</div>
+
+<div class="top-line"></div>
+
+<h1 class="article-title">
+BUDI DIKENANG, JASA DIHARGAI:
+SENATOR PERLIS TUNJUKKAN JIWA ANAK NEGERI,
+PMX TERUS MEMBELA PEMBANGUNAN PERLIS
+</h1>
+
+<div class="article-author">
+Oleh: Shahbudin Embun<br>
+Anak Jati Perlis
+</div>
+
+<img src="Uncle17.jpg"
+     class="hero-image"
+     alt="Shahbudin Embun - Budi Dikenang, Jasa Dihargai">
+
+<div class="article-body">
+
+<p>
+Ada satu ungkapan orang tua-tua yang cukup mendalam maknanya dalam kehidupan kita:
+</p>
+
+<div class="quote-box">
+Jika kita tidak mampu membalas budi seseorang, sekurang-kurangnya jangan kita lupa untuk mengenang jasa dan kebaikannya.
+</div>
+
+<p>
+Ungkapan inilah yang mengingatkan saya kepada arwah ayah saya, Tok Imam Haji Embun Musa, yang sejak dahulu mendidik saya supaya menjadi manusia yang tahu mengenang budi.
+</p>
+
+<p>
+Sebab itulah saya cukup tersentuh apabila mengikuti rakaman ucapan sahabat saya, YB Senator Tuan Azahar bin Hassan, atau lebih mesra dikenali sebagai Cikgu Azhar, dari negeri Perlis, yang menyampaikan penghargaan kepada Perdana Menteri, YAB Dato' Seri Anwar Ibrahim (PMX), berhubung peruntukan pembangunan besar yang telah diluluskan untuk negeri Perlis.
+</p>
+
+<h2 class="section-title">
+BUKAN SEKADAR UCAPAN TERIMA KASIH, TETAPI LAMBANG BUDI DAN KEIKHLASAN
+</h2>
+
+<p>
+Saya ingin merakamkan setinggi-tinggi tahniah kepada YB Senator Azahar.
+</p>
+
+<p>
+Pada pandangan saya, tindakan beliau menyatakan penghargaan secara terbuka di Parlimen memperlihatkan satu nilai yang semakin penting dalam politik hari ini, iaitu keberanian untuk mengiktiraf kebaikan dan jasa tanpa terlalu dibelenggu perbezaan politik.
+</p>
+
+<p>
+Inilah jiwa dan hati budi seorang anak Perlis yang tahu menghargai sumbangan kepada tanah kelahirannya.
+</p>
+
+<p>
+Politik tidak seharusnya menjadikan kita terlalu berkira sehingga perkara baik pun tidak mahu diakui.
+</p>
+
+<p>
+Apabila sesuatu keputusan membawa manfaat kepada rakyat, kita harus berani memberikan pengiktirafan sewajarnya.
+</p>
+
+<h2 class="section-title">
+RM677.75 JUTA UNTUK PERLIS: SATU PELUANG BESAR YANG TIDAK BOLEH DISIA-SIAKAN
+</h2>
+
+<p>
+Untuk rekod, Kerajaan Persekutuan telah meluluskan peruntukan sebanyak <span class="highlight">RM677.75 juta</span> kepada negeri Perlis bagi tahun 2027.
+</p>
+
+<p>
+Peruntukan ini meliputi sektor penting termasuk pendidikan, infrastruktur, perumahan, kesihatan, keselamatan, ekonomi dan kemudahan awam.
+</p>
+
+<p>
+Ini bukan jumlah yang kecil bagi sebuah negeri yang mempunyai keluasan dan jumlah penduduk yang relatif kecil.
+</p>
+
+<p>
+Peruntukan ini juga mencerminkan pendekatan pembangunan yang mengambil kira keperluan negeri-negeri yang mempunyai kemampuan hasil yang terhad.
+</p>
+
+<p>
+Namun, saya ingin menegaskan bahawa peruntukan yang besar mesti diterjemahkan kepada hasil yang benar-benar dirasai rakyat.
+</p>
+
+<p>
+Rakyat Perlis mahu melihat jalan raya yang lebih baik, peluang pekerjaan untuk anak muda, kemudahan kesihatan yang lebih sempurna, perumahan mampu milik, pendidikan berkualiti serta pertumbuhan ekonomi yang lebih rancak.
+</p>
+
+<p>
+Kita mahu melihat Perlis berkembang dan tidak terus dianggap sebagai sebuah negeri kecil yang ketinggalan dalam arus pembangunan negara.
+</p>
+
+<h2 class="section-title">
+TERIMA KASIH PMX KERANA TIDAK MELUPAKAN PERLIS
+</h2>
+
+<p>
+Saya juga ingin merakamkan penghargaan dan ucapan terima kasih kepada Perdana Menteri, Dato' Seri Anwar Ibrahim.
+</p>
+
+<p>
+Sebagai seorang Anak Jati Perlis, saya amat menghargai perhatian Kerajaan Persekutuan terhadap pembangunan negeri kelahiran saya.
+</p>
+
+<p>
+Saya percaya pembangunan negara tidak boleh hanya tertumpu kepada negeri-negeri yang mempunyai hasil ekonomi besar.
+</p>
+
+<p>
+Negeri kecil juga mempunyai rakyat yang berhak menikmati kemudahan, peluang dan taraf kehidupan yang lebih baik.
+</p>
+
+<p>
+Perlis mempunyai potensi strategik, khususnya melalui Perlis Inland Port, pembangunan kawasan Chuping, sektor pertanian, perdagangan rentas sempadan serta hubungan ekonomi dengan negara jiran.
+</p>
+
+<p>
+Semua ini perlu digerakkan secara tersusun supaya peruntukan yang diluluskan menjadi pemangkin kepada kemajuan jangka panjang.
+</p>
+
+<h2 class="section-title">
+PENGHARGAAN SAYA KEPADA SAHABAT, YB SENATOR AZAHAR
+</h2>
+
+<p>
+Kepada sahabat saya, YB Senator Azahar, syabas dan tahniah.
+</p>
+
+<p>
+Saya menghargai keberanian dan keikhlasan YB menyampaikan penghargaan tersebut.
+</p>
+
+<p>
+Teruskan menjadi suara rakyat Perlis di Dewan Negara. Jangan sekadar menyatakan terima kasih, tetapi teruskan juga memperjuangkan kepentingan rakyat, memantau pelaksanaan projek dan memastikan setiap ringgit peruntukan membawa manfaat kepada masyarakat.
+</p>
+
+<p>
+Inilah yang rakyat mahukan daripada seorang wakil negeri.
+</p>
+
+<p>
+Akhir kata, saya ingin mengulangi pesan arwah ayah saya, Tok Imam Haji Embun Musa:
+</p>
+
+<div class="quote-box">
+Kalau tidak mampu membalas budi, kenanglah budi orang yang pernah menolong kita.
+</div>
+
+<p>
+Terima kasih PMX atas perhatian dan komitmen kepada pembangunan Perlis.
+</p>
+
+<p>
+Tahniah YB Senator Azahar kerana menunjukkan contoh politik yang matang, beradab dan tahu mengenang jasa.
+</p>
+
+<p>
+Perlis mungkin sebuah negeri kecil pada peta Malaysia, tetapi Perlis besar di hati kami yang merupakan anak jatinya.
+</p>
+
+<p>
+Semoga Perlis terus maju, makmur dan sejahtera.
+</p>
+
+<div class="final-message">
+TERIMA KASIH PMX.<br>
+SYABAS YB SENATOR AZAHAR.<br>
+<span class="red-highlight">HIDUP PERLIS!</span>
+</div>
+
+<div class="author-sign">
+Ikhlas,<br><br>
+SHAHBUDIN EMBUN<br>
+Anak Jati Perlis
+</div>
+
+</div>
+
+<div class="article-footer">
+
+<div class="top-line"></div>
+
+<p>
+NANIS COMMUNICATION | IPK MEDIA
+</p>
+
+<p>
+INFORMATION • PUBLICATION • DIGITAL MEDIA
+</p>
+
+<a href="/" class="back-button">
+← KEMBALI KE PAGE UTAMA
+</a>
+
+</div>
+
+</main>
+
+</body>
+</html>
