@@ -7,17 +7,307 @@
 
 <title>Titah Agong Mesti Dihayati | Nanis Communication</title>
 
-<meta name="description" content="MPM menyokong titah Seri Paduka Baginda Yang di-Pertuan Agong. Kestabilan negara bukan bahan permainan politik. Artikel Shahbudin Embun.">
+<meta name="description" content="MPM menyokong titah Seri Paduka Baginda. Kestabilan negara bukan bahan permainan politik. Shahbudin Embun.">
 
+<style>
+:root {
+    --ivory: #fbf8f2;
+    --cream: #f3eee5;
+    --blue: #e8eff5;
+    --lavender: #eeeaf4;
+    --gold: #b49a68;
+    --ink: #343b46;
+    --muted: #777b83;
+    --white: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--ivory);
+    color: var(--ink);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.85;
+}
+
+/* MAIN CONTAINER */
+
+.nc-editorial {
+    max-width: 900px;
+    margin: 35px auto;
+    padding: 18px;
+}
+
+/* TOP LABEL */
+
+.nc-topline {
+    text-align: center;
+    color: #9a8055;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* HEADER PANEL */
+
+.nc-heading {
+    background: linear-gradient(
+        135deg,
+        #f0e9df,
+        #edf1f5,
+        #f0ebf5
+    );
+    border: 1px solid #e6dfd2;
+    border-radius: 18px;
+    padding: 35px 28px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(70,60,45,.06);
+}
+
+.nc-category {
+    display: inline-block;
+    padding: 6px 17px;
+    border: 1px solid #c7b28d;
+    border-radius: 30px;
+    color: #92784d;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.nc-heading h1 {
+    font-size: clamp(25px, 4vw, 38px);
+    line-height: 1.3;
+    margin: 0 auto 17px;
+    max-width: 750px;
+    color: #354354;
+    font-weight: normal;
+}
+
+.nc-heading h2 {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+    letter-spacing: .5px;
+    color: #707987;
+    font-weight: normal;
+    max-width: 690px;
+    margin: 0 auto;
+}
+
+/* AUTHOR DETAILS */
+
+.nc-author {
+    margin: 20px auto 0;
+    padding-top: 16px;
+    border-top: 1px solid rgba(160,140,110,.3);
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    line-height: 1.9;
+    color: #666d77;
+}
+
+.nc-author strong {
+    color: #46546a;
+    font-size: 14px;
+}
+
+/* IMAGE FRAME */
+
+.nc-image-frame {
+    width: 100%;
+    max-width: 540px;
+    margin: 30px auto;
+    padding: 9px;
+    background: white;
+    border: 1px solid #e4dac8;
+    border-radius: 15px;
+    box-shadow: 0 9px 25px rgba(50,50,50,.08);
+}
+
+.nc-image-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 9px;
+}
+
+.nc-image-caption {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    color: #92929a;
+    padding: 9px 5px 3px;
+}
+
+/* ARTICLE BODY */
+
+.nc-reading {
+    max-width: 760px;
+    margin: 35px auto;
+    background: #fffefa;
+    border: 1px solid #eee7dc;
+    border-radius: 16px;
+    padding: 38px 42px;
+    box-shadow: 0 6px 20px rgba(60,50,40,.035);
+}
+
+.nc-reading p {
+    font-size: 16px;
+    line-height: 2;
+    text-align: justify;
+    margin: 0 0 20px;
+    color: #444b54;
+}
+
+/* SECTION HEADINGS */
+
+.nc-reading h3 {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: #586b82;
+    margin: 38px 0 20px;
+    padding: 13px 16px;
+    background: linear-gradient(90deg,#e9eff5,#f4f0f6);
+    border-left: 4px solid var(--gold);
+    border-radius: 4px 10px 10px 4px;
+    letter-spacing: .4px;
+}
+
+/* CLOSING */
+
+.nc-daulat {
+    text-align: center;
+    font-size: 23px !important;
+    letter-spacing: 3px;
+    color: #9b8052 !important;
+    background: #f4eee3 !important;
+    border: 1px solid #e5d8c1;
+    border-left: 1px solid #e5d8c1 !important;
+    border-radius: 10px !important;
+    padding: 18px !important;
+    margin-top: 35px !important;
+}
+
+.nc-signature {
+    margin-top: 30px;
+    padding: 22px;
+    background: #f0f2f5;
+    border-radius: 12px;
+    border-bottom: 3px solid #c1aa7c;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    line-height: 1.9;
+    color: #596371;
+}
+
+.nc-signature strong {
+    color: #35465c;
+    font-size: 16px;
+}
+
+/* FOOTER */
+
+.nc-editorial-footer {
+    text-align: center;
+    padding: 25px 15px;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    color: #85858b;
+}
+
+.nc-back {
+    display: inline-block;
+    text-decoration: none;
+    background: #e9edf2;
+    color: #48586d;
+    border: 1px solid #d6dce4;
+    padding: 11px 22px;
+    border-radius: 30px;
+    font-size: 12px;
+    letter-spacing: .5px;
+    margin-bottom: 18px;
+    transition: .3s;
+}
+
+.nc-back:hover {
+    background: #e6dcc9;
+    color: #55452e;
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    .nc-editorial {
+        margin: 12px auto;
+        padding: 11px;
+    }
+
+    .nc-heading {
+        padding: 26px 17px;
+        border-radius: 13px;
+    }
+
+    .nc-heading h1 {
+        font-size: 25px;
+    }
+
+    .nc-heading h2 {
+        font-size: 12px;
+    }
+
+    .nc-image-frame {
+        max-width: 88%;
+        margin: 23px auto;
+        padding: 6px;
+    }
+
+    .nc-image-frame img {
+        max-height: 280px;
+    }
+
+    .nc-reading {
+        padding: 23px 18px;
+        margin: 22px auto;
+    }
+
+    .nc-reading p {
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    .nc-reading h3 {
+        font-size: 14px;
+        margin-top: 30px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-<article class="nc-article-page">
+<main class="nc-editorial">
 
-    <header class="nc-article-header">
+    <div class="nc-topline">
+        NANIS COMMUNICATION
+    </div>
 
-        <span class="nc-tag">POLITIK NASIONAL | MPM</span>
+    <header class="nc-heading">
+
+        <div class="nc-category">
+            POLITIK NASIONAL · MPM
+        </div>
 
         <h1>
             TITAH AGONG MESTI DIHAYATI:
@@ -30,35 +320,31 @@
             KERAJAAN PERLU DIBERI RUANG MELAKSANAKAN AMANAH
         </h2>
 
-        <div class="nc-article-meta">
-            <span>Oleh: Shahbudin Embun</span>
-            <span>17.12.2026 | Khamis</span>
-        </div>
-
-        <p>
-            Penganalisis Politik merangkap Pengerusi Biro
-            Politik Kepimpinan serta Pentadbiran Negara,
+        <div class="nc-author">
+            <strong>Shahbudin Embun</strong><br>
+            17 Disember 2026 · Khamis<br>
+            Penganalisis Politik merangkap Pengerusi Biro Politik
+            Kepimpinan serta Pentadbiran Negara,
             Majlis Perundingan Melayu (MPM)
-        </p>
+        </div>
 
     </header>
 
 
-    <figure class="nc-article-featured-image">
+    <figure class="nc-image-frame">
 
         <img src="Uncle1-7.jpg"
-             alt="Titah Agong Mesti Dihayati - Shahbudin Embun"
+             alt="Titah Agong Mesti Dihayati"
              loading="eager">
 
-        <figcaption>
-            Kestabilan negara merupakan kepentingan bersama
-            seluruh rakyat Malaysia.
+        <figcaption class="nc-image-caption">
+            SHAHBUDIN EMBUN | MAJLIS PERUNDINGAN MELAYU
         </figcaption>
 
     </figure>
 
 
-    <div class="nc-article-content">
+    <article class="nc-reading">
 
         <p>
             Perkembangan politik negara sejak kebelakangan ini
@@ -70,9 +356,9 @@
         <p>
             Dalam suasana wujudnya pelbagai spekulasi mengenai
             kedudukan Kerajaan Perpaduan dan hala tuju kerjasama
-            politik, perhatian seluruh negara kini tertumpu
-            kepada titah Seri Paduka Baginda Yang di-Pertuan
-            Agong, Sultan Ibrahim, selepas menerima menghadap
+            politik, perhatian seluruh negara kini tertumpu kepada
+            titah Seri Paduka Baginda Yang di-Pertuan Agong,
+            Sultan Ibrahim, selepas menerima menghadap
             Perdana Menteri, Datuk Seri Anwar Ibrahim di Istana
             Pasir Pelangi, Johor Bahru pada 16 Disember 2026.
         </p>
@@ -101,28 +387,27 @@
 
         <p>
             Kestabilan politik bukan sekadar soal siapa menjadi
-            Perdana Menteri atau parti mana yang menguasai
-            kerajaan. Ia berkait secara langsung dengan
-            keyakinan pelabur, pertumbuhan ekonomi, peluang
-            pekerjaan, kebajikan rakyat dan imej Malaysia
-            di peringkat antarabangsa.
+            Perdana Menteri atau parti mana yang menguasai kerajaan.
+            Ia berkait secara langsung dengan keyakinan pelabur,
+            pertumbuhan ekonomi, peluang pekerjaan, kebajikan
+            rakyat dan imej Malaysia di peringkat antarabangsa.
         </p>
 
         <p>
-            Rakyat sudah tentu tidak mahu negara terus
-            dibelenggu oleh pertelingkahan politik yang tidak
-            berkesudahan sehingga menjejaskan tumpuan kerajaan
-            terhadap pembangunan dan kesejahteraan rakyat.
+            Rakyat sudah tentu tidak mahu negara terus dibelenggu
+            oleh pertelingkahan politik yang tidak berkesudahan
+            sehingga menjejaskan tumpuan kerajaan terhadap
+            pembangunan dan kesejahteraan rakyat.
         </p>
 
 
         <h3>HORMATI INSTITUSI RAJA BERPERLEMBAGAAN</h3>
 
         <p>
-            Dalam sebuah negara yang mengamalkan sistem Raja
-            Berperlembagaan dan Demokrasi Berparlimen, institusi
-            Yang di-Pertuan Agong mempunyai kedudukan yang
-            termaktub dalam Perlembagaan Persekutuan.
+            Dalam sebuah negara yang mengamalkan sistem
+            Raja Berperlembagaan dan Demokrasi Berparlimen,
+            institusi Yang di-Pertuan Agong mempunyai kedudukan
+            yang termaktub dalam Perlembagaan Persekutuan.
         </p>
 
         <p>
@@ -165,7 +450,10 @@
         </p>
 
 
-        <h3>MPM: UTAMAKAN NEGARA, BUKAN KEPENTINGAN KELOMPOK</h3>
+        <h3>
+            MPM: UTAMAKAN NEGARA,
+            BUKAN KEPENTINGAN KELOMPOK
+        </h3>
 
         <p>
             MPM berpandangan bahawa semua pemimpin politik,
@@ -218,48 +506,39 @@
         </p>
 
 
-        <h3 class="nc-daulat">
-            DAULAT TUANKU.
-        </h3>
+        <h3 class="nc-daulat">DAULAT TUANKU.</h3>
 
 
-        <div class="nc-article-author">
+        <div class="nc-signature">
 
-            <strong>Shahbudin Embun</strong>
-
-            <p>Penganalisis Politik</p>
-
-            <p>
-                Pengerusi Biro Politik Kepimpinan serta
-                Pentadbiran Negara
-            </p>
-
-            <p>
-                Majlis Perundingan Melayu (MPM)
-            </p>
+            <strong>Shahbudin Embun</strong><br>
+            Penganalisis Politik<br>
+            Pengerusi Biro Politik Kepimpinan serta
+            Pentadbiran Negara<br>
+            Majlis Perundingan Melayu (MPM)
 
         </div>
 
-    </div>
+    </article>
 
 
-    <footer class="nc-article-footer">
+    <footer class="nc-editorial-footer">
 
-        <a href="index.html" class="nc-btn">
+        <a href="index.html" class="nc-back">
             ← KEMBALI KE HALAMAN PENERBIT
         </a>
 
-        <p>
-            Nanis Communication | IPK MEDIA
-        </p>
+        <div>
+            NANIS COMMUNICATION | IPK MEDIA
+        </div>
 
-        <p>
+        <div>
             © Nanis Communication. All Rights Reserved.
-        </p>
+        </div>
 
     </footer>
 
-</article>
+</main>
 
 </body>
 </html>
