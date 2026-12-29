@@ -1,0 +1,684 @@
+
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>UMNO PARTI KERAMAT - Shahbudin Embun | Nanis Communication</title>
+
+<meta name="description" content="UMNO PARTI KERAMAT: Titah Agong, kedudukan Zahid Hamidi dan ujian mempertahankan maruah parti menjelang 9 Januari 2027. Oleh Shahbudin Embun.">
+
+<style>
+
+:root {
+  --pink:#d94e9b;
+  --pink-light:#fff0f8;
+  --blue:#173f78;
+  --blue-dark:#102b52;
+  --yellow:#f2c62e;
+  --white:#ffffff;
+  --text:#30394a;
+  --light:#f7f9fd;
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin:0;
+  padding:0;
+  background:#f2f4fa;
+  color:var(--text);
+  font-family:Arial, Helvetica, sans-serif;
+  line-height:1.8;
+}
+
+/* TOPBAR */
+
+.topbar {
+  background:var(--blue-dark);
+  padding:13px 20px;
+  border-bottom:4px solid var(--yellow);
+}
+
+.brand {
+  max-width:1050px;
+  margin:auto;
+  color:#fff;
+  font-size:17px;
+  font-weight:800;
+  letter-spacing:2px;
+}
+
+.brand span {
+  color:#f18ac5;
+}
+
+/* HERO */
+
+.hero {
+  background:linear-gradient(120deg,#f6d8e9,#dce9ff,#fff2bd);
+  padding:48px 20px 42px;
+  text-align:center;
+  border-bottom:1px solid #ead3e3;
+}
+
+.hero-label {
+  display:inline-block;
+  background:var(--pink);
+  color:#fff;
+  padding:6px 16px;
+  border-radius:30px;
+  font-size:11px;
+  font-weight:bold;
+  letter-spacing:1.5px;
+}
+
+.hero h1 {
+  max-width:900px;
+  margin:20px auto 12px;
+  color:var(--blue-dark);
+  font-size:31px;
+  line-height:1.35;
+  font-weight:900;
+}
+
+.hero-line {
+  width:85px;
+  height:5px;
+  background:var(--yellow);
+  margin:20px auto;
+  border-radius:10px;
+}
+
+.hero p {
+  color:#775071;
+  font-size:14px;
+  font-weight:bold;
+}
+
+/* ARTICLE CONTAINER */
+
+.article-container {
+  max-width:920px;
+  margin:35px auto;
+  padding:0 18px;
+}
+
+.article-card {
+  background:#fff;
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 6px 25px rgba(25,53,95,.09);
+  border-top:5px solid var(--pink);
+}
+
+/* COVER IMAGE */
+
+.cover-image {
+  width:100%;
+  padding:22px 22px 5px;
+  text-align:center;
+  background:#fffafd;
+}
+
+.cover-image img {
+  display:block;
+  width:100%;
+  max-width:760px;
+  max-height:520px;
+  height:auto;
+  object-fit:contain;
+  margin:auto;
+  border-radius:9px;
+}
+
+/* ARTICLE BODY */
+
+.article-body {
+  padding:30px 42px 40px;
+}
+
+.article-title {
+  color:var(--blue);
+  font-size:27px;
+  font-weight:900;
+  line-height:1.45;
+  margin:0 0 20px;
+}
+
+.article-byline {
+  padding:15px 19px;
+  background:var(--pink-light);
+  border-left:5px solid var(--pink);
+  border-bottom:2px solid var(--yellow);
+  color:#73345d;
+  font-size:13px;
+  line-height:1.8;
+  margin-bottom:28px;
+}
+
+.article-byline strong {
+  color:var(--blue);
+}
+
+.article-body p {
+  font-size:16px;
+  line-height:1.95;
+  margin:0 0 21px;
+  text-align:justify;
+}
+
+.article-body h2 {
+  font-size:19px;
+  color:var(--blue);
+  line-height:1.5;
+  margin:38px 0 20px;
+  padding:12px 15px;
+  background:linear-gradient(90deg,#fce4f1,#e9f1ff);
+  border-left:5px solid var(--pink);
+  border-bottom:2px solid var(--yellow);
+}
+
+.article-body ul {
+  padding-left:25px;
+  margin:10px 0 25px;
+}
+
+.article-body li {
+  margin-bottom:10px;
+  line-height:1.8;
+  font-size:15px;
+}
+
+.article-body strong {
+  color:var(--blue-dark);
+}
+
+.highlight {
+  background:#fff6d7;
+  border-left:4px solid var(--yellow);
+  padding:16px 20px;
+  margin:25px 0;
+  border-radius:5px;
+}
+
+.highlight p {
+  margin:0;
+  font-weight:bold;
+  color:var(--blue-dark);
+}
+
+.closing {
+  background:linear-gradient(120deg,#fff0f8,#eaf2ff);
+  border:1px solid #efc6df;
+  border-bottom:4px solid var(--yellow);
+  padding:22px;
+  margin:30px 0;
+  border-radius:9px;
+}
+
+.closing p {
+  color:var(--blue-dark);
+  font-weight:bold;
+  margin-bottom:15px;
+}
+
+.signature {
+  border-top:2px solid var(--pink);
+  margin-top:30px;
+  padding-top:20px;
+  color:var(--blue);
+  font-weight:bold;
+  line-height:1.8;
+}
+
+/* NAVIGATION */
+
+.navigation {
+  text-align:center;
+  padding:30px 15px;
+  background:#fff;
+  border-top:1px solid #eee;
+}
+
+.nav-btn {
+  display:inline-block;
+  padding:11px 20px;
+  margin:6px;
+  border-radius:6px;
+  background:var(--blue);
+  color:#fff !important;
+  text-decoration:none;
+  font-size:12px;
+  font-weight:bold;
+}
+
+.home-btn {
+  background:var(--pink);
+  border-bottom:3px solid var(--yellow);
+}
+
+/* ADVERTISEMENT */
+
+.advertisement {
+  max-width:850px;
+  margin:25px auto;
+  padding:20px;
+  text-align:center;
+  background:#fff5fb;
+  border:1px dashed #dc83b7;
+  border-radius:10px;
+}
+
+.advertisement p {
+  color:var(--blue);
+  font-weight:bold;
+  font-size:13px;
+}
+
+/* FOOTER */
+
+footer {
+  background:var(--blue-dark);
+  border-top:5px solid var(--yellow);
+  padding:25px 15px;
+  text-align:center;
+  color:#fff;
+  font-size:12px;
+}
+
+footer strong {
+  color:#f18ac5;
+  letter-spacing:1px;
+}
+
+footer p {
+  margin:5px 0;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:600px) {
+
+  .hero {
+    padding:35px 15px;
+  }
+
+  .hero h1 {
+    font-size:23px;
+  }
+
+  .article-container {
+    margin:20px auto;
+    padding:0 10px;
+  }
+
+  .article-body {
+    padding:22px 18px 30px;
+  }
+
+  .article-title {
+    font-size:22px;
+  }
+
+  .article-body p {
+    font-size:15px;
+    line-height:1.85;
+  }
+
+  .article-body h2 {
+    font-size:17px;
+  }
+
+  .cover-image {
+    padding:12px 12px 3px;
+  }
+
+  .cover-image img {
+    max-height:420px;
+    width:100%;
+    object-fit:contain;
+  }
+
+  .brand {
+    font-size:14px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+
+<header class="topbar">
+  <div class="brand">
+    NANIS <span>COMMUNICATION</span>
+    | ARTICLE & PUBLICATION
+  </div>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+
+  <span class="hero-label">
+    ANALISIS POLITIK
+  </span>
+
+  <h1>
+    UMNO PARTI KERAMAT: TITAH AGONG, KEDUDUKAN ZAHID HAMIDI DAN UJIAN MEMPERTAHANKAN MARUAH PARTI MENJELANG 9 JANUARI 2027
+  </h1>
+
+  <div class="hero-line"></div>
+
+  <p>
+    SHAHBUDIN EMBUN | PENGANALISIS POLITIK
+  </p>
+
+</section>
+
+<!-- ARTICLE -->
+
+<main class="article-container">
+
+<article class="article-card">
+
+  <!-- COVER IMAGE -->
+
+  <div class="cover-image">
+    <img src="Uncle27.jpg"
+         alt="Shahbudin Embun - UMNO Parti Keramat"
+         loading="eager">
+  </div>
+
+  <!-- ARTICLE CONTENT -->
+
+  <div class="article-body">
+
+    <h1 class="article-title">
+      UMNO PARTI KERAMAT: TITAH AGONG, KEDUDUKAN ZAHID HAMIDI DAN UJIAN MEMPERTAHANKAN MARUAH PARTI MENJELANG 9 JANUARI 2027
+    </h1>
+
+    <div class="article-byline">
+      <strong>Oleh: Shahbudin Embun</strong><br>
+      Penganalisis Politik<br>
+      Ketua Penerangan UMNO Cawangan Titi Beratap,
+      Bahagian Arau, Perlis
+    </div>
+
+    <p>
+      Kenyataan Setiausaha Agung UMNO, Datuk Dr Asyraf Wajdi Dusuki, yang menyentuh pendirian kepimpinan parti terhadap titah Kebawah Duli Yang Maha Mulia Seri Paduka Baginda Yang di-Pertuan Agong telah membuka satu ruang perbincangan yang sangat penting dalam politik tanah air.
+    </p>
+
+    <p>
+      Apa yang menarik perhatian ialah penegasan beliau bahawa UMNO tidak pernah membelakangkan Tuanku Agong kerana institusi Raja merupakan antara asas perjuangan parti ini.
+    </p>
+
+    <p>
+      Namun, satu ayat dalam kenyataan tersebut perlu diberikan perhatian khusus:
+    </p>
+
+    <div class="highlight">
+      <p>
+        “Sedangkan Tuanku Agong menitahkan supaya semua Menteri termasuk TPM supaya dikekalkan bukan Menteri sahaja.”
+      </p>
+    </div>
+
+    <p>
+      Ayat ini membawa satu persoalan besar yang memerlukan penjelasan: apakah skop sebenar titah Baginda terhadap kedudukan semua anggota pentadbiran, termasuk Timbalan Perdana Menteri, Dato' Seri Dr Ahmad Zahid Hamidi?
+    </p>
+
+    <p>
+      Jika prinsip yang dinyatakan ialah semua Menteri termasuk TPM perlu dikekalkan, maka persoalan mengenai kedudukan Zahid tidak seharusnya dipisahkan daripada perbincangan keseluruhan titah tersebut.
+    </p>
+
+    <h2>
+      1. TITAH AGONG BUKAN UNTUK DITAFSIR SECARA SEPARUH-SEPARUH
+    </h2>
+
+    <p>
+      Institusi Yang di-Pertuan Agong merupakan institusi tertinggi negara yang mempunyai kedudukan dan kuasa berdasarkan Perlembagaan Persekutuan.
+    </p>
+
+    <p>
+      Titah Baginda pada 24 Disember 2026 mengenai keperluan semua Menteri dan Timbalan Menteri kekal dalam pentadbiran kerajaan perlu difahami berdasarkan kenyataan rasmi Istana Negara.
+    </p>
+
+    <p>
+      Apabila Setiausaha Agung UMNO sendiri menyebut bahawa titah itu merangkumi semua Menteri termasuk TPM, maka wajar timbul persoalan tentang bagaimana kedudukan tersebut telah ditangani dalam perkembangan politik seterusnya.
+    </p>
+
+    <p>
+      PMX, Datuk Seri Anwar Ibrahim, pada 25 Disember dilaporkan mengakui bahawa beliau telah menasihati Baginda supaya menerima peletakan jawatan Zahid.
+    </p>
+
+    <p>
+      Perkara ini menimbulkan perbincangan mengenai perbezaan antara nasihat Perdana Menteri, perkenan Yang di-Pertuan Agong dan skop titah Baginda yang dikeluarkan selepas itu.
+    </p>
+
+    <p>
+      Kita tidak seharusnya membuat kesimpulan undang-undang tanpa meneliti keseluruhan dokumen dan urutan keputusan rasmi.
+    </p>
+
+    <p>
+      Namun, satu perkara jelas: isu ini memerlukan penjelasan yang telus agar tidak menimbulkan kekeliruan dalam kalangan rakyat dan ahli UMNO.
+    </p>
+
+    <h2>
+      2. UMNO TIDAK BOLEH DIUKUR BERDASARKAN KEPENTINGAN SESEORANG INDIVIDU
+    </h2>
+
+    <p>
+      UMNO telah melalui pelbagai zaman, kepimpinan dan pergolakan politik.
+    </p>
+
+    <p>
+      Ramai pemimpin telah datang dan pergi. Ada yang pernah menjadi Perdana Menteri, Timbalan Perdana Menteri, Menteri Besar dan Menteri Kabinet.
+    </p>
+
+    <p>
+      Namun, UMNO sebagai sebuah organisasi politik terus mempunyai sejarah dan identitinya sendiri.
+    </p>
+
+    <p>
+      Sebab itulah kepentingan parti tidak sepatutnya disamakan dengan kepentingan mana-mana individu.
+    </p>
+
+    <p>
+      Perbezaan pandangan antara pemimpin perlu diselesaikan melalui perbincangan, musyawarah dan mekanisme yang termaktub dalam Perlembagaan UMNO.
+    </p>
+
+    <p>
+      Tidak seharusnya berlaku keadaan apabila perbezaan pendapat menjadi alasan untuk memecahkan kesatuan organisasi.
+    </p>
+
+    <p>
+      Kekuatan UMNO terletak pada institusinya, bukan semata-mata pada nama seseorang pemimpin.
+    </p>
+
+    <h2>
+      3. SEJARAH UMNO DAN INSTITUSI RAJA-RAJA MELAYU TIDAK BOLEH DIPISAHKAN
+    </h2>
+
+    <p>
+      Kita tidak boleh bercakap mengenai sejarah UMNO tanpa mengingati peristiwa penubuhannya pada 11 Mei 1946 di Istana Johor Bahru.
+    </p>
+
+    <p>
+      UMNO lahir daripada kebangkitan orang Melayu dalam menghadapi Malayan Union dan mempertahankan kedudukan Raja-Raja Melayu serta kepentingan bangsa.
+    </p>
+
+    <p>
+      Sejarah tersebut merupakan sebahagian daripada perjalanan pembentukan negara Malaysia.
+    </p>
+
+    <p>
+      Hubungan UMNO dengan institusi Raja-Raja Melayu bukan sekadar hubungan politik, tetapi mempunyai latar belakang sejarah dan kenegaraan yang mendalam.
+    </p>
+
+    <p>
+      Sebab itu, kesetiaan kepada Raja dan Negara perlu terus menjadi prinsip yang dihormati oleh seluruh kepimpinan dan anggota parti.
+    </p>
+
+    <p>
+      Pada masa yang sama, prinsip tersebut hendaklah dilaksanakan berlandaskan Perlembagaan Persekutuan dan tidak dijadikan alat untuk kepentingan politik mana-mana pihak.
+    </p>
+
+    <h2>
+      4. 9 JANUARI 2027: UMNO PERLU MEMPERLIHATKAN KEMATANGAN INSTITUSINYA
+    </h2>
+
+    <p>
+      Perhimpunan Agung Khas UMNO pada 9 Januari 2027 merupakan satu peristiwa penting dalam menentukan hala tuju parti.
+    </p>
+
+    <p>
+      Inilah masanya seluruh kepimpinan, termasuk Presiden, Timbalan Presiden, Naib Presiden, Majlis Kerja Tertinggi dan perwakilan, menilai perkembangan politik semasa secara menyeluruh.
+    </p>
+
+    <p>
+      Antara perkara yang wajar diberikan perhatian ialah:
+    </p>
+
+    <ul>
+      <li>Pendirian rasmi UMNO terhadap titah Yang di-Pertuan Agong.</li>
+      <li>Penjelasan mengenai kedudukan Dato' Seri Dr Ahmad Zahid Hamidi.</li>
+      <li>Kedudukan Menteri dan Timbalan Menteri UMNO dalam pentadbiran kerajaan.</li>
+      <li>Hubungan antara keputusan parti dengan peruntukan Perlembagaan Persekutuan.</li>
+      <li>Kesatuan kepimpinan dan masa depan organisasi.</li>
+    </ul>
+
+    <p>
+      Keputusan yang dibuat perlu mengambil kira kepentingan negara, kestabilan pentadbiran dan tanggungjawab UMNO kepada rakyat.
+    </p>
+
+    <p>
+      Perhimpunan tersebut juga perlu menjadi ruang untuk memperlihatkan bahawa UMNO mempunyai mekanisme institusi bagi menangani perbezaan pandangan tanpa bergantung kepada kehendak seseorang individu.
+    </p>
+
+    <h2>
+      5. UMNO PARTI KERAMAT: WARISAN BESAR, AMANAH BESAR
+    </h2>
+
+    <p>
+      Ungkapan UMNO sebagai PARTI KERAMAT mempunyai nilai sejarah dan emosi yang tersendiri dalam kalangan ahli serta penyokongnya.
+    </p>
+
+    <p>
+      Tetapi keramatnya sesebuah organisasi tidak seharusnya hanya diukur melalui sejarah silam.
+    </p>
+
+    <p>
+      Ia juga perlu dibuktikan melalui integriti kepimpinan, kekuatan organisasi, kesetiaan kepada prinsip perlembagaan dan keupayaan membawa perubahan.
+    </p>
+
+    <p>
+      UMNO tidak boleh menjadi milik seseorang individu. UMNO juga tidak boleh dijadikan medan untuk kepentingan kelompok tertentu.
+    </p>
+
+    <p>
+      Parti ini perlu terus terbuka kepada teguran, pembaharuan dan penilaian rakyat.
+    </p>
+
+    <p>
+      Kekuatan sebenar sesebuah parti ialah apabila pemimpinnya mampu mengutamakan kepentingan organisasi dan negara melebihi kepentingan peribadi.
+    </p>
+
+    <h2>
+      PENUTUP: UMNO MESTI MEMPERTAHANKAN PRINSIP, SEJARAH DAN MARUAHNYA
+    </h2>
+
+    <p>
+      Saya berpandangan bahawa perkembangan politik hari ini merupakan satu ujian penting kepada UMNO.
+    </p>
+
+    <p>
+      Kita tidak boleh melupakan sejarah perjuangan parti ini. Kita juga tidak boleh mengambil mudah kedudukan institusi Raja-Raja Melayu dan kepentingan Perlembagaan Persekutuan.
+    </p>
+
+    <p>
+      Apa yang lebih penting ialah memastikan setiap keputusan politik dibuat secara matang, berprinsip dan bertanggungjawab.
+    </p>
+
+    <p>
+      UMNO perlu membuktikan bahawa kekuatan organisasi tidak bergantung kepada seorang individu sahaja, sebaliknya berpaksikan sejarah, perjuangan, perlembagaan dan kesatuan anggotanya.
+    </p>
+
+    <p>
+      Menjelang 9 Januari 2027, seluruh ahli dan kepimpinan UMNO wajar memberikan perhatian kepada persoalan besar ini:
+    </p>
+
+    <div class="closing">
+
+      <p>
+        APAKAH UMNO AKAN TERUS BERPEGANG KEPADA PRINSIP PERJUANGANNYA, MENJUNJUNG INSTITUSI RAJA-RAJA MELAYU DAN MEMPERTAHANKAN KEDAULATAN PERLEMBAGAAN NEGARA?
+      </p>
+
+      <p>
+        Sejarah telah mencatatkan kelahiran UMNO. Generasi hari ini pula bertanggungjawab menentukan bagaimana sejarah itu akan diteruskan.
+      </p>
+
+      <p>
+        UMNO BUKAN MILIK SESEORANG. UMNO ADALAH SEBUAH INSTITUSI YANG MEMPUNYAI SEJARAH, PERJUANGAN DAN AMANAH KEPADA NEGARA.
+      </p>
+
+    </div>
+
+    <div class="signature">
+      Shahbudin Embun<br>
+      Penganalisis Politik<br>
+      Ketua Penerangan UMNO Cawangan Titi Beratap,
+      Bahagian Arau, Perlis
+    </div>
+
+  </div>
+
+</article>
+
+</main>
+
+<!-- ADVERTISEMENT -->
+
+<div class="advertisement">
+  <p>
+    NANIS COMMUNICATION
+    <br>
+    DIGITAL PUBLICATION & MEDIA PLATFORM
+  </p>
+</div>
+
+<!-- NAVIGATION -->
+
+<div class="navigation">
+
+  <a href="https://naniscommunication.com"
+     class="nav-btn home-btn">
+     ← KEMBALI KE HALAMAN PENERBIT
+  </a>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+  <strong>NANIS COMMUNICATION</strong>
+
+  <p>
+    Digital Publication | Article | Media
+  </p>
+
+  <p>
+    © 2026 Nanis Communication. All Rights Reserved.
+  </p>
+
+</footer>
+
+</body>
+</html>
